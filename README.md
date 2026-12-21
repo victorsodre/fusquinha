@@ -1,6 +1,6 @@
 # Fusquinha
 
-An interactive 3D yellow Volkswagen Beetle viewer. Explore the vehicle through orbit and zoom controls, assembly and part selection, isolation, wireframe, PNG capture, and a progressive disassembly of 515 elements.
+An interactive 3D yellow Volkswagen Beetle viewer. Explore the vehicle through orbit and zoom controls, assembly and part selection, isolation, wireframe, PNG capture, and a progressive disassembly of 28 named parts. The car is a 1965 VW 1200 rebuilt part by part in Tripo and scaled to the official Volkswagen data; see [docs/ASSETS.md](docs/ASSETS.md).
 
 **[Open Fusquinha online](https://victorsodre.github.io/fusquinha/)**
 
@@ -62,13 +62,15 @@ The publication script prepares only the publication branch and preserves the cu
 
 ## Model pipeline
 
-```sh
-python3 scripts/download-source.py
-blender --background --factory-startup --disable-autoexec --threads 2 --python scripts/prepare-model.py
-blender --background --factory-startup --disable-autoexec --threads 2 --python scripts/export-model.py
-```
+The 1965 VW 1200 is generated in Tripo Studio and assembled in Blender on the lab machine (scripts in `~/Code/tripo/fusca/blender/`, log of every generation and credit in `~/Code/tripo/fusca/rodada.md`):
 
-The pipeline keeps the source `.blend` in `/private/tmp/fusca-source.blend`, separates its islands, and exports `public/models/fusca.glb` with its manifest. Embedded asset scripts remain disabled. The project is an educational visual exploration: its artistic islands are not an OEM catalog or manufacturing documentation, and the Brazilian reinterpretation does not claim complete historical fidelity to any national year or model.
+1. official Volkswagen photo → 4K upscale → Tripo H3.5 image-to-model (8K PBR, Ultra geometry) → Tripo segmentation;
+2. `assemble_body.py` transfers the segment labels to the full 8K mesh, groups them into named parts, scales by the official 2.400 m wheelbase and turns the car to glTF axes;
+3. `f1_prepare.py`, `f2_paint.py`: height to 1.500 m and solar-yellow paint baked on painted parts;
+4. `f3_finish.py`, `f4_fix.py`, `f5_engine_bay.py`, `f6_export.py`: engine from a reference photo, pivots and axes, interference check, master GLB and the web GLB (≤150k triangles, ≤10 MB);
+5. `python3 scripts/tripo-manifest.py parts.json public/models/fusca-manifest.json`.
+
+The geometry is AI-generated, not an OEM catalog or manufacturing documentation. Measurements and sources are in [docs/ASSETS.md](docs/ASSETS.md).
 
 ## Sound effects
 

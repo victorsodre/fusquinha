@@ -8,19 +8,18 @@ const manifest = JSON.parse(readFileSync(new URL('../public/models/fusca-manifes
 
 test('every catalog piece has finite geometry and a unique identity', () => {
   assertManifest(manifest);
-  assert.ok(manifest.objects.length > 100);
+  assert.ok(manifest.objects.length >= 25 && manifest.objects.length <= 35, 'the plan is 25 to 35 named parts');
   assert.throws(() => assertManifest({ objects: [manifest.objects[0], manifest.objects[0]] }));
 });
 
-test('license plates retain their intended scale and vertical orientation', () => {
-  const plates = manifest.objects.filter(piece => piece.label.startsWith('Placa cenográfica'));
-  assert.equal(plates.length, 2);
-  for (const plate of plates) {
-    const size = plate.max.map((value, index) => value - plate.min[index]);
-    assert.ok(Math.abs(size[0] - .316) < .001, 'Plate width must be 316 mm');
-    assert.ok(Math.abs(size[1] - .104) < .001, 'Plate height must be 104 mm');
-    assert.ok(size[2] < .001, 'Plate must stand vertically across the car');
+test('parts have English names, a pivot and sit on the ground in glTF axes', () => {
+  for (const piece of manifest.objects) {
+    assert.match(piece.id, /^[a-z][a-z0-9_]*$/, `${piece.id} must be an English snake_case name`);
+    assert.ok(piece.pivot && piece.pivot.every(Number.isFinite), `${piece.id} needs a pivot`);
+    assert.ok(piece.min[1] > -.02, `${piece.id} must not sink under the floor`);
   }
+  const front = manifest.objects.find(p => p.id === 'bumper_front')!, rear = manifest.objects.find(p => p.id === 'bumper_rear')!;
+  assert.ok(front.center[2] > 0 && rear.center[2] < 0, '+Z is the front of the car');
 });
 
 test('full disassembly assigns every piece a distinct non-overlapping slot', () => {

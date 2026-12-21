@@ -11,6 +11,10 @@ export interface Piece {
   min: Vector;
   max: Vector;
   center: Vector;
+  /** Rotation pivot in model space (glTF axes: +Y up, +Z front, +X car left). */
+  pivot?: Vector;
+  /** Rotation axis for moving parts (unit vector), or null. */
+  axis?: Vector | null;
 }
 
 export interface Manifest {
@@ -39,16 +43,16 @@ export const groups: { id: GroupId; name: string; subtitle: string; description:
     description: 'Bancos, volante, painel e comandos do modelo. Um interior compacto, com detalhes que ficam mais fáceis de ver ao isolar o conjunto.',
     working: 'O volante comanda a direção. Pedais e alavancas permitem controlar aceleração, frenagem, embreagem e câmbio. O painel reúne os instrumentos de condução.' },
   { id: 'engine', name: 'Motor boxer', subtitle: 'O coração fica lá atrás',
-    description: 'O motor traseiro do Fusca, com quatro cilindros opostos e refrigeração a ar. O asset inclui uma representação visual de seus componentes externos.',
+    description: 'O motor traseiro de 1.192 cm³ (77 × 64 mm, 34 cv), com quatro cilindros opostos e refrigeração a ar. Gerado na Tripo a partir da foto de um motor VW 1.192 cm³ de verdade e posto atrás do eixo traseiro.',
     working: 'Os pistões trabalham em pares opostos. A ventoinha conduz ar pelo motor e suas aletas ajudam a dissipar calor. A transmissão leva o movimento às rodas traseiras.' },
-  { id: 'mechanical', name: 'Suspensão e escape', subtitle: 'Entre a rua e o caminho',
-    description: 'Elementos mecânicos sob a carroceria: suspensão, transmissão e escapamento, conforme a geometria disponível neste modelo.',
+  { id: 'mechanical', name: 'Eixo dianteiro', subtitle: 'Entre a rua e o caminho',
+    description: 'O eixo dianteiro com os dois tubos das barras de torção e os braços arrastados. Câmbio, semieixos traseiros e escapamento não foram gerados nesta rodada: faltou foto de referência livre boa o bastante.',
     working: 'A suspensão permite que as rodas acompanhem irregularidades do piso. O escapamento conduz os gases do motor e reduz o ruído por meio do silenciador.' },
   { id: 'wheels', name: 'Rodas e pneus', subtitle: 'Cromado, borracha e asfalto',
-    description: 'Quatro pneus, rodas de aço e seus detalhes. As calotas cromadas foram acrescentadas nesta releitura para dar ao amarelinho aquele jeito familiar.',
+    description: 'Quatro rodas de aço 4J × 15 com pneus 5.60-15 e as calotas cromadas do modelo 1965. Use “Manobra” para ver as rodas esterçarem (34° / 28°) e rodarem sem escorregar.',
     working: 'Os pneus fazem o contato com o solo. As rodas são fixadas aos cubos e transmitem os esforços de aceleração, direção e frenagem. As calotas cobrem o centro das rodas.' },
   { id: 'chassis', name: 'Plataforma', subtitle: 'A base de tudo',
-    description: 'A estrutura inferior representada pelo artista. É a base visual sobre a qual se organizam a cabine e os componentes do carro.',
+    description: 'A estrutura inferior como a IA deduziu a partir da foto externa. É uma base visual, não um desenho de fábrica.',
     working: 'No Fusca clássico, a plataforma e a carroceria são conjuntos unidos por fixações. A estrutura recebe as cargas dos ocupantes e as ligações com os conjuntos mecânicos.' },
   { id: 'trim', name: 'Faróis e acabamentos', subtitle: 'O charme mora nos detalhes',
     description: 'Faróis, lanternas, para-choques, frisos e pequenos acabamentos. Abra o seletor de peças para explorar cada elemento modelado.',

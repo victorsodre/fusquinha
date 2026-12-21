@@ -36,7 +36,7 @@ export function createVehicleSounds(onError: () => void) {
         clearTimeout(doorTimer); stop('door-open'); stop('door-close');
         if (enabled) play('door-open');
         else doorTimer = setTimeout(() => play('door-close'), 280);
-      } else loop(key, enabled);
+      } else if (key === 'hazards' || key === 'wipers') loop(key, enabled);
     },
     loop,
     clock(name: LoopSound) { const audio = sounds.get(name)!; return audio.paused ? null : audio.currentTime; },

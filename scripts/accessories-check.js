@@ -19,7 +19,7 @@ async page => {
   await page.waitForFunction(() => document.querySelector('canvas').dataset.headlights === 'false' && document.querySelector('[data-sfx="headlights-off"]').currentTime > 0);
 
   await click('Abrir porta do motorista');
-  await page.waitForFunction(() => document.querySelector('canvas').dataset.doorAngle === '1.1200'); await settle();
+  await page.waitForFunction(() => document.querySelector('canvas').dataset.doorAngle === '1.3963'); await settle();
   assert(await sound('door-open').evaluate(audio => audio.currentTime > .5), 'Opening cue must have played');
   await page.screenshot({ path: `${output}/door-open.png` });
   await click('Fechar porta do motorista');
@@ -27,10 +27,17 @@ async page => {
   await page.waitForFunction(() => document.querySelector('canvas').dataset.doorAngle === '0.0000'); await settle();
 
   await click('Ligar limpadores');
-  await page.waitForFunction(() => Number(document.querySelector('canvas').dataset.wiperAngle) < -1 && !document.querySelector('[data-sfx="wipers"]').paused);
+  await page.waitForFunction(() => Number(document.querySelector('canvas').dataset.wiperAngle) > 1 && !document.querySelector('[data-sfx="wipers"]').paused);
   await page.screenshot({ path: `${output}/wipers-moving.png` });
   const wiper = await page.locator('canvas').getAttribute('data-wiper-angle');
   await page.waitForFunction(previous => document.querySelector('canvas').dataset.wiperAngle !== previous, wiper);
+  await click('Esterçar e manobrar o Fusca');
+  await page.waitForFunction(() => Math.abs(Number(document.querySelector('canvas').dataset.steer)) > .9);
+  await page.screenshot({ path: `${output}/maneuver-steer.png` });
+  await page.waitForFunction(() => Math.abs(Number(document.querySelector('canvas').dataset.travel)) > .3, null, { timeout: 90000 });
+  await page.screenshot({ path: `${output}/maneuver-roll.png` });
+  await click('Parar a manobra');
+  await page.waitForFunction(() => document.querySelector('canvas').dataset.travel === '0.0000' && document.querySelector('canvas').dataset.steer === '0.0000');
   await click('Ligar pisca-alerta');
   await page.waitForFunction(() => document.querySelector('canvas').dataset.hazardPulse === 'true');
   await page.screenshot({ path: `${output}/hazards-on.png` });
@@ -41,7 +48,7 @@ async page => {
   assert(await page.locator('audio').evaluateAll(nodes => nodes.every(audio => audio.muted)), 'Mute must apply to engine and every accessory');
   assert(await sound('wipers').evaluate(audio => !audio.paused), 'Muting must preserve the animation clock');
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.waitForFunction(() => document.querySelector('canvas').dataset.wiperAngle === '-0.5800' && document.querySelector('canvas').dataset.hazardPulse === 'true');
+  await page.waitForFunction(() => document.querySelector('canvas').dataset.wiperAngle === '0.5800' && document.querySelector('canvas').dataset.hazardPulse === 'true');
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await click('Ativar sons');
   await click('Desligar limpadores'); await click('Desligar pisca-alerta');
@@ -53,7 +60,7 @@ async page => {
   await click('Separar todas as peças');
   await page.waitForFunction(() => document.querySelector('canvas').dataset.explosion === '1.000'); await settle();
   assert(await page.locator('canvas').getAttribute('data-door-angle') === '0.0000', 'Disassembly must restore articulation to its base pose');
-  assert(await page.locator('canvas').getAttribute('data-visible-pieces') === '515', 'Articulation must not lose pieces');
+  assert(await page.locator('canvas').getAttribute('data-visible-pieces') === '28', 'Articulation must not lose pieces');
   await click('Montar Fusca'); await settle();
   const frame = Number(await page.locator('canvas').getAttribute('data-frames'));
   await page.setViewportSize({ width: 390, height: 844 });

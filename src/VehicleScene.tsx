@@ -149,7 +149,8 @@ const VehicleScene = forwardRef<SceneHandle, Props>(function VehicleScene(props,
     }
     function fit(immediate = false) {
       const p = current.current;
-      const direction = p.vehicleSwitches.doorOpen ? new THREE.Vector3(-5.7, 3.4, 6.6).normalize() : viewDirection;
+      // The driver door is on the car's left (+X): look at it from that side when it opens.
+      const direction = p.vehicleSwitches.doorOpen ? new THREE.Vector3(6.6, 3.4, 2.6).normalize() : viewDirection;
       if (p.isolated && p.selected && pieces.length) {
         const box = new THREE.Box3();
         for (const part of pieces) {
@@ -325,11 +326,13 @@ const VehicleScene = forwardRef<SceneHandle, Props>(function VehicleScene(props,
         part.node.quaternion.copy(part.homeQuaternion);
       }
       const rigState = vehicleRig?.update(p.vehicleSwitches, dt, !p.isolated && progress === 0, reduced.matches, { hazards: p.audioClock('hazards'), wipers: p.audioClock('wipers') });
+      // The maneuver rolls the whole car; its wheels turn by travel / rolling radius, so they do not slip.
+      model.position.z += rigState?.travel ?? 0;
       platform.visible = !p.isolated && progress < .68;
       contactShadow.mesh.visible = !p.isolated && progress < .3;
       floor.visible = progress < .55 && !p.isolated;
       key.castShadow = progress < .55 && !p.isolated;
-      const nextContactState = `${progress}:${rigState?.doorAngle.toFixed(3) ?? 0}`;
+      const nextContactState = `${progress}:${rigState?.doorAngle.toFixed(3) ?? 0}:${rigState?.travel.toFixed(3) ?? 0}`;
       if (loaded && contactShadow.mesh.visible && nextContactState !== contactState && now - lastContactShadow > 140) {
         contactShadow.capture(); contactState = nextContactState; lastContactShadow = now;
         canvas.dataset.contactShadows = String(++contactCaptures);
@@ -366,6 +369,8 @@ const VehicleScene = forwardRef<SceneHandle, Props>(function VehicleScene(props,
       canvas.dataset.headlights = String(rigState?.headlightsOn ?? false);
       canvas.dataset.doorAngle = (rigState?.doorAngle ?? 0).toFixed(4);
       canvas.dataset.wiperAngle = (rigState?.wiperAngle ?? 0).toFixed(4);
+      canvas.dataset.steer = (rigState?.steer ?? 0).toFixed(4);
+      canvas.dataset.travel = (rigState?.travel ?? 0).toFixed(4);
       canvas.dataset.hazardPulse = String(rigState?.pulse ?? false);
       canvas.dataset.settled = String(progress === targetProgress && !cameraMoving && !rigState?.transitioning && now >= resizeUntil);
       renderer.render(scene, camera);

@@ -21,7 +21,7 @@ async page => {
   await settle();
   await capture('desktop-assembled');
   const total = Number(await page.locator('canvas').getAttribute('data-pieces'));
-  assert(total === 515, 'All 515 pieces must load');
+  assert(total === 28, 'All 28 pieces must load');
   assert((await page.locator('.coordinates').innerText()).includes('VITÓRIA, ES'), 'Project location must be Vitória, ES');
   assert(await page.locator('.group-row').last().evaluate(el => el.getBoundingClientRect().bottom <= el.parentElement.getBoundingClientRect().bottom), 'All nine groups must fit in the desktop catalog');
   const contactShadows = await page.locator('canvas').getAttribute('data-contact-shadows');
@@ -47,9 +47,9 @@ async page => {
   await page.waitForFunction(() => document.querySelector('audio:not([data-sfx])').paused && document.querySelector('canvas').dataset.engineVibrating === 'false');
   assert(await page.locator('canvas').getAttribute('data-engine-motion') === '0,0,0', 'Engine must return to its exact resting position');
 
-  await page.getByRole('button', { name: /Motor boxer 97/ }).click();
+  await page.getByRole('button', { name: /Motor boxer 1$/ }).click();
   await page.getByRole('button', { name: 'Isolar conjunto', exact: true }).click();
-  await visible(97); await settle(); await capture('desktop-engine');
+  await visible(1); await settle(); await capture('desktop-engine');
   await page.getByRole('combobox', { name: 'Selecionar peça individual' }).selectOption({ index: 1 });
   await visible(1); await settle();
   const beforeZoom = Number(await page.locator('canvas').getAttribute('data-camera-distance'));
@@ -77,9 +77,9 @@ async page => {
   await page.waitForFunction(() => document.querySelector('canvas').dataset.explosion === '0.000');
   await settle();
 
-  await page.getByRole('textbox', { name: 'Buscar uma peça' }).fill('Calota');
+  await page.getByRole('textbox', { name: 'Buscar uma peça' }).fill('Roda');
   const results = page.locator('.search-result');
-  assert(await results.count() === 4, 'Search must find four added hubcaps');
+  assert(await results.count() === 4, 'Search must find the four wheels');
   await results.first().click();
   await page.getByRole('button', { name: 'Isolar esta peça', exact: true }).click();
   await visible(1); await settle();
@@ -91,7 +91,7 @@ async page => {
   assert(await page.locator('dialog').evaluate(d => d.open), 'Credits dialog must open');
   assert((await page.locator('.credits > div').first().innerText()).includes('Victor'), 'Victor must receive the first credit');
   assert(await page.locator('.brand h1').innerText() === 'fusquinha.', 'Project must be named fusquinha');
-  assert((await page.locator('dialog').innerText()).includes('Rodrigo Marini'), 'Author credit must be present');
+  assert((await page.locator('dialog').innerText()).includes('Tripo'), 'Model credit must be present');
   await capture('credits');
   await page.keyboard.press('Escape');
   await page.getByRole('button', { name: 'Sobre o projeto', exact: true }).click();
@@ -108,9 +108,9 @@ async page => {
   await settle(); await capture('mobile-assembled');
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'No mobile horizontal overflow');
   await page.getByRole('button', { name: 'Abrir catálogo', exact: true }).click();
-  await page.getByRole('button', { name: /Motor boxer 97/ }).click();
+  await page.getByRole('button', { name: /Motor boxer 1$/ }).click();
   await page.getByRole('button', { name: 'Isolar conjunto', exact: true }).click();
-  await visible(97); await settle(); await capture('mobile-engine');
+  await visible(1); await settle(); await capture('mobile-engine');
   assert(await page.evaluate(() => document.querySelector('canvas').getBoundingClientRect().bottom <= document.querySelector('.detail-panel').getBoundingClientRect().top), 'Mobile detail panel must not cover the model viewport');
   await page.getByRole('button', { name: 'Fechar detalhes', exact: true }).click();
   await page.getByRole('button', { name: 'Separar todas as peças', exact: true }).click();
