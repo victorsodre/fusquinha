@@ -2,7 +2,7 @@
 
 An interactive 3D yellow Volkswagen Beetle viewer. Explore the vehicle through orbit and zoom controls, assembly and part selection, isolation, wireframe, PNG capture, and a progressive disassembly of 28 named parts. The car is a 1965 VW 1200 rebuilt part by part in Tripo and scaled to the official Volkswagen data; see [docs/ASSETS.md](docs/ASSETS.md).
 
-**[Open Fusquinha online](https://victorsodre.github.io/fusquinha/)**
+**[Open Fusquinha online](https://victorsodre.github.io/fusquinha/)** · [Project page](https://ovictorlab.com/en/projects/beetle)
 
 Concept and direction by **Victor** — [@ovictor on X](https://x.com/ovictor) and [@ovictorlab on YouTube](https://www.youtube.com/@ovictorlab).
 
