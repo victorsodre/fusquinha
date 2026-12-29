@@ -1,5 +1,25 @@
 import * as THREE from 'three';
 
+/** Make a ground material fade out towards the left, right and bottom edges of the picture, so floor and shadows
+ * never end on a hard line where the canvas ends. `anchor` is the shader chunk the fade goes in front of and
+ * `alpha` the value it scales. Returns the uniform to fill with the drawing-buffer size before each render. */
+export function fadeAtViewportEdges(material: THREE.Material, anchor: string, alpha: string) {
+  const viewport = { value: new THREE.Vector2(1, 1) };
+  material.onBeforeCompile = shader => {
+    shader.uniforms.garageViewport = viewport;
+    shader.fragmentShader = `uniform vec2 garageViewport;\n${shader.fragmentShader}`.replace(
+      anchor,
+      `vec2 garageScreen = gl_FragCoord.xy / garageViewport;
+       ${alpha} *= smoothstep(0.0, 0.08, garageScreen.x)
+         * smoothstep(0.0, 0.08, 1.0 - garageScreen.x)
+         * smoothstep(0.0, 0.12, garageScreen.y);
+       ${anchor}`,
+    );
+  };
+  material.customProgramCacheKey = () => `garage-edge-fade:${anchor}`;
+  return viewport;
+}
+
 // A quiet, worn stone floor. The alpha falloff blends into the page's courtyard.
 export function createGarageFloor(renderer: THREE.WebGLRenderer) {
   const canvas = document.createElement('canvas'); canvas.width = canvas.height = 1024;
@@ -25,21 +45,9 @@ export function createGarageFloor(renderer: THREE.WebGLRenderer) {
   context.globalCompositeOperation = 'destination-in'; context.fillStyle = fade; context.fillRect(0, 0, 1024, 1024);
   const texture = new THREE.CanvasTexture(canvas); texture.colorSpace = THREE.SRGBColorSpace;
   texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
-  const material = new THREE.MeshStandardMaterial({ map: texture, color: '#fff5d9', transparent: true, roughness: .97, metalness: 0, envMapIntensity: 1.55, depthWrite: false });
+  const material = new THREE.MeshStandardMaterial({ map: texture, color: '#f6f4ee', transparent: true, roughness: .97, metalness: 0, envMapIntensity: 1.55, depthWrite: false });
   // Fade only the floor at viewport edges, keeping the car and labels intact.
-  const viewport = { value: new THREE.Vector2() };
-  material.onBeforeCompile = shader => {
-    shader.uniforms.garageViewport = viewport;
-    shader.fragmentShader = `uniform vec2 garageViewport;\n${shader.fragmentShader}`.replace(
-      '#include <alphatest_fragment>',
-      `vec2 garageScreen = gl_FragCoord.xy / garageViewport;
-       diffuseColor.a *= smoothstep(0.0, 0.08, garageScreen.x)
-         * smoothstep(0.0, 0.08, 1.0 - garageScreen.x)
-         * smoothstep(0.0, 0.12, garageScreen.y);
-       #include <alphatest_fragment>`,
-    );
-  };
-  material.customProgramCacheKey = () => 'garage-floor-edge-fade';
+  const viewport = fadeAtViewportEdges(material, '#include <alphatest_fragment>', 'diffuseColor.a');
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), material);
   ground.onBeforeRender = () => { renderer.getDrawingBufferSize(viewport.value); };
   ground.rotation.x = -Math.PI / 2; ground.position.y = -.003; ground.receiveShadow = true;

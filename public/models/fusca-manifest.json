@@ -1,147 +1,41 @@
 {
- "name": "Fusca 1965 — VW 1200 refeito peça por peça na Tripo",
- "author": "Victor (montagem e escala) · Tripo H3.5 (geometria e textura)",
+ "name": "Fusca 1965 — VW 1200 reconstruído por código",
+ "author": "Victor · forma capturada com Tripo H3.5, superfícies e peças reconstruídas por código no Blender",
  "source": "https://github.com/victorsodre/fusquinha/blob/main/docs/ASSETS.md",
  "sourceYear": 1965,
- "license": "Geometria gerada na Tripo em conta paga e privada; referências e licenças em docs/ASSETS.md",
+ "license": "Modelo próprio; referências e licenças em docs/ASSETS.md",
  "licenseUrl": "https://www.volkswagen-newsroom.com/en/vehicle-data-beetle-kaefer-12001200l-profile-19585",
- "changes": "Carroceria por foto oficial VW (upscale 4K, H3.5, textura 8K PBR, geometria Ultra), segmentada e regrupada em peças; escala pelo entre-eixos oficial; altura corrigida para 1,500 m; pintura amarela; motor por foto CC BY-SA 4.0; versão web decimada.",
- "scope": "VW 1200 Sedan (Typ 11), ano-modelo 1965. Medidas conferidas contra a ficha oficial; geometria gerada por IA, sem equivalência com peças de reposição.",
- "checks": {
-  "scale": 4.070006016263318,
-  "wheelbase": 2.4,
-  "track_front": 1.3008480668067932,
-  "track_front_official": 1.305,
-  "track_rear": 1.2998854517936707,
-  "track_rear_official": 1.288,
-  "length": 3.9850486516952515,
-  "length_official": 4.07,
-  "width_with_mirror": 1.5416538715362549,
-  "width_official": 1.54,
-  "height": 1.5,
-  "height_official": 1.5,
-  "tire_diameter": [
-   0.664443850517273,
-   0.6572398545686156,
-   0.6492285523563623,
-   0.6574882748536766
-  ],
-  "tire_diameter_derived": 0.643,
-  "max_label_distance": 4.579730739351362e-05,
-  "height_correction": 0.9676020603154883,
-  "interference_triangle_pairs": {
-   "door_left|body_shell": 84,
-   "door_right|body_shell": 215
-  },
-  "engine_scale": 1.0250388484522108,
-  "engine_width_estimate": 0.74,
-  "engine_bottom_estimate": 0.22,
-  "engine_envelope_estimate_m": [
-   0.74,
-   0.56,
-   0.56
-  ],
-  "engine_flange_gap_estimate_m": 0.18,
-  "engine_bottom_m": 0.1599999964237213,
-  "door_left_frame_faces_moved": 131734,
-  "windshield_normal_gltf": [
-   -0.0180090849631616,
-   0.5786213569161374,
-   0.8153974479843051
-  ],
-  "engine_envelope_final_m": [
-   0.7400000095367432,
-   0.559999942779541,
-   0.5600001215934753
-  ],
-  "engine_flange_gap_m": 0.15000002384185795,
-  "engine_forward_nudge_mm": 0
- },
+ "changes": "Carroceria ajustada como superfícies lisas sobre a forma de uma geração Tripo H3.5; rodas, vidros, cromados, plataforma, suspensão, motor e interior modelados por código a partir das medidas da ficha de 1965.",
+ "scope": "VW 1200 Sedan (Typ 11), ano-modelo 1965. Medidas gerais da ficha oficial; não é desenho de fábrica nem de peça de reposição.",
+ "triangles": 532235,
  "objects": [
   {
    "id": "body_shell",
    "group": "body",
-   "label": "Carroceria",
-   "descriptionKey": "Carroceria",
-   "sourceObject": "tripo-h3.5",
-   "faces": 1949106,
+   "label": "Carroceria (monobloco)",
+   "labelEn": "Body shell",
+   "info": "Teto, colunas, laterais traseiras e painéis dianteiro e traseiro numa peça só, aparafusada à plataforma.",
+   "infoEn": "Roof, pillars, rear quarters and the front and rear panels in one piece, bolted to the platform.",
+   "faces": 48112,
    "min": [
-    -0.77082,
-    0.2111,
-    -1.97457
+    -0.72167,
+    0.23443,
+    -1.98426
    ],
    "max": [
-    0.77083,
-    1.5,
-    1.78032
+    0.72168,
+    1.49863,
+    1.78672
    ],
    "center": [
     1e-05,
-    0.85555,
-    -0.09712
+    0.86653,
+    -0.09877
    ],
    "pivot": [
     1e-05,
-    0.85555,
-    -0.09712
-   ],
-   "axis": null
-  },
-  {
-   "id": "bumper_front",
-   "group": "trim",
-   "label": "Para-choque dianteiro",
-   "descriptionKey": "Para-choque dianteiro",
-   "sourceObject": "tripo-h3.5",
-   "faces": 108437,
-   "min": [
-    -0.68481,
-    0.33068,
-    1.65016
-   ],
-   "max": [
-    0.68606,
-    0.52334,
-    1.9013
-   ],
-   "center": [
-    0.00063,
-    0.42701,
-    1.77573
-   ],
-   "pivot": [
-    0.00063,
-    0.42701,
-    1.77573
-   ],
-   "axis": null
-  },
-  {
-   "id": "bumper_rear",
-   "group": "trim",
-   "label": "Para-choque traseiro",
-   "descriptionKey": "Para-choque traseiro",
-   "sourceObject": "tripo-h3.5",
-   "faces": 115371,
-   "min": [
-    -0.71635,
-    0.33101,
-    -2.08375
-   ],
-   "max": [
-    0.71625,
-    0.52418,
-    -1.80403
-   ],
-   "center": [
-    -5e-05,
-    0.42759,
-    -1.94389
-   ],
-   "pivot": [
-    -5e-05,
-    0.42759,
-    -1.94389
+    0.86653,
+    -0.09877
    ],
    "axis": null
   },
@@ -149,94 +43,128 @@
    "id": "door_left",
    "group": "doors",
    "label": "Porta esquerda (motorista)",
-   "descriptionKey": "Porta esquerda (motorista)",
-   "sourceObject": "tripo-h3.5",
-   "faces": 157497,
+   "labelEn": "Left door (driver)",
+   "info": "Porta de 950 mm, com duas dobradiças na coluna dianteira; abre cerca de 80 graus.",
+   "infoEn": "950 mm door on two hinges at the front pillar; it opens about 80 degrees.",
+   "faces": 5100,
    "min": [
-    0.447,
-    0.38729,
-    -0.29918
+    0.47748,
+    0.3878,
+    -0.33155
    ],
    "max": [
-    0.74922,
-    1.38318,
-    0.51304
+    0.72088,
+    1.36112,
+    0.59225
    ],
    "center": [
-    0.59811,
-    0.88524,
-    0.10693
+    0.59918,
+    0.87446,
+    0.13035
    ],
    "pivot": [
-    0.61856,
-    0.61236,
-    0.51304
+    0.62258,
+    0.71039,
+    0.59513
    ],
    "axis": [
-    0.0,
-    1.0,
-    0.0
-   ]
+    -0.05367,
+    0.99856,
+    0.00017
+   ],
+   "rig": "door_left"
   },
   {
    "id": "door_right",
    "group": "doors",
    "label": "Porta direita",
-   "descriptionKey": "Porta direita",
-   "sourceObject": "tripo-h3.5",
-   "faces": 98488,
+   "labelEn": "Right door",
+   "info": "Porta de 950 mm, com duas dobradiças na coluna dianteira; abre cerca de 80 graus.",
+   "infoEn": "950 mm door on two hinges at the front pillar; it opens about 80 degrees.",
+   "faces": 5100,
    "min": [
-    -0.74809,
-    0.38918,
-    -0.33675
+    -0.72088,
+    0.3878,
+    -0.33155
    ],
    "max": [
-    -0.50672,
-    1.36407,
-    0.52522
+    -0.47748,
+    1.36112,
+    0.59225
    ],
    "center": [
-    -0.62741,
-    0.87663,
-    0.09423
+    -0.59918,
+    0.87446,
+    0.13035
    ],
    "pivot": [
-    -0.74809,
-    0.87663,
-    0.52522
+    -0.62258,
+    0.71039,
+    0.59513
    ],
    "axis": [
-    0.0,
-    1.0,
-    0.0
+    0.05367,
+    0.99856,
+    0.00017
    ]
   },
   {
-   "id": "engine_boxer_1192",
-   "group": "engine",
-   "label": "Motor boxer 1.192 cm³",
-   "descriptionKey": "Motor boxer 1.192 cm³",
-   "sourceObject": "tripo-h3.5",
-   "faces": 1993312,
+   "id": "hood_front",
+   "group": "body",
+   "label": "Capô dianteiro",
+   "labelEn": "Front hood",
+   "info": "Tampa do porta-malas dianteiro, articulada atrás, junto ao para-brisa.",
+   "infoEn": "Lid of the front luggage compartment, hinged at the rear, next to the windshield.",
+   "faces": 5766,
    "min": [
-    -0.37,
-    0.16,
-    -1.91
+    -0.48357,
+    0.43733,
+    0.69943
    ],
    "max": [
-    0.37,
-    0.72,
-    -1.35
+    0.48357,
+    1.06269,
+    1.78225
    ],
    "center": [
     0.0,
-    0.44,
-    -1.63
+    0.75001,
+    1.24084
    ],
    "pivot": [
     0.0,
-    0.16,
-    -1.63
+    0.75001,
+    1.24084
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_lid",
+   "group": "body",
+   "label": "Tampa do motor",
+   "labelEn": "Engine lid",
+   "info": "Tampa do compartimento do motor, articulada em cima.",
+   "infoEn": "Lid of the engine compartment, hinged at the top.",
+   "faces": 3240,
+   "min": [
+    -0.41359,
+    0.45936,
+    -1.95789
+   ],
+   "max": [
+    0.41353,
+    0.93595,
+    -1.54854
+   ],
+   "center": [
+    -3e-05,
+    0.69765,
+    -1.75322
+   ],
+   "pivot": [
+    -3e-05,
+    0.69765,
+    -1.75322
    ],
    "axis": null
   },
@@ -244,28 +172,29 @@
    "id": "fender_front_left",
    "group": "body",
    "label": "Para-lama dianteiro esquerdo",
-   "descriptionKey": "Para-lama dianteiro esquerdo",
-   "sourceObject": "tripo-h3.5",
-   "faces": 78501,
+   "labelEn": "Left front fender",
+   "info": "Para-lama aparafusado à carroceria, com friso de borracha na junta; pode ser trocado sozinho.",
+   "infoEn": "Fender bolted to the body with a rubber welt in the joint; it can be replaced on its own.",
+   "faces": 6848,
    "min": [
-    0.28314,
-    0.26206,
-    0.62924
+    0.26525,
+    0.26241,
+    0.61623
    ],
    "max": [
-    0.75574,
-    0.84086,
-    1.74816
+    0.75943,
+    0.83988,
+    1.72179
    ],
    "center": [
-    0.51944,
-    0.55146,
-    1.1887
+    0.51234,
+    0.55115,
+    1.16901
    ],
    "pivot": [
-    0.51944,
-    0.55146,
-    1.1887
+    0.51234,
+    0.55115,
+    1.16901
    ],
    "axis": null
   },
@@ -273,144 +202,1574 @@
    "id": "fender_front_right",
    "group": "body",
    "label": "Para-lama dianteiro direito",
-   "descriptionKey": "Para-lama dianteiro direito",
-   "sourceObject": "tripo-h3.5",
-   "faces": 152438,
+   "labelEn": "Right front fender",
+   "info": "Para-lama aparafusado à carroceria, com friso de borracha na junta; pode ser trocado sozinho.",
+   "infoEn": "Fender bolted to the body with a rubber welt in the joint; it can be replaced on its own.",
+   "faces": 6848,
    "min": [
-    -0.75486,
-    0.26218,
-    0.6193
+    -0.75943,
+    0.26241,
+    0.61623
    ],
    "max": [
-    -0.27908,
-    0.8402,
-    1.74604
+    -0.26525,
+    0.83988,
+    1.72179
    ],
    "center": [
-    -0.51697,
-    0.55119,
-    1.18267
+    -0.51234,
+    0.55115,
+    1.16901
    ],
    "pivot": [
-    -0.51697,
-    0.55119,
-    1.18267
+    -0.51234,
+    0.55115,
+    1.16901
    ],
    "axis": null
   },
   {
-   "id": "front_axle_beam",
-   "group": "mechanical",
-   "label": "Eixo dianteiro (barras de torção)",
-   "descriptionKey": "Eixo dianteiro (barras de torção)",
-   "sourceObject": "tripo-h3.5",
-   "faces": 146747,
-   "min": [
-    -0.59072,
-    0.18869,
-    0.72413
-   ],
-   "max": [
-    0.58564,
-    0.4356,
-    1.26574
-   ],
-   "center": [
-    -0.00254,
-    0.31214,
-    0.99493
-   ],
-   "pivot": [
-    -0.00254,
-    0.31214,
-    0.99493
-   ],
-   "axis": null
-  },
-  {
-   "id": "headlight_left",
-   "group": "trim",
-   "label": "Farol esquerdo",
-   "descriptionKey": "Farol esquerdo",
-   "sourceObject": "tripo-h3.5",
-   "faces": 14771,
-   "min": [
-    0.36067,
-    0.49605,
-    1.55911
-   ],
-   "max": [
-    0.60533,
-    0.76028,
-    1.68406
-   ],
-   "center": [
-    0.483,
-    0.62816,
-    1.62159
-   ],
-   "pivot": [
-    0.483,
-    0.62816,
-    1.62159
-   ],
-   "axis": null
-  },
-  {
-   "id": "headlight_right",
-   "group": "trim",
-   "label": "Farol direito",
-   "descriptionKey": "Farol direito",
-   "sourceObject": "tripo-h3.5",
-   "faces": 15316,
-   "min": [
-    -0.60873,
-    0.49948,
-    1.55936
-   ],
-   "max": [
-    -0.35945,
-    0.75853,
-    1.69015
-   ],
-   "center": [
-    -0.48409,
-    0.62901,
-    1.62476
-   ],
-   "pivot": [
-    -0.48409,
-    0.62901,
-    1.62476
-   ],
-   "axis": null
-  },
-  {
-   "id": "hood_front",
+   "id": "fender_rear_left",
    "group": "body",
-   "label": "Capô e painel dianteiro",
-   "descriptionKey": "Capô e painel dianteiro",
-   "sourceObject": "tripo-h3.5",
-   "faces": 170684,
+   "label": "Para-lama traseiro esquerdo",
+   "labelEn": "Left rear fender",
+   "info": "Para-lama aparafusado à carroceria, com friso de borracha na junta; pode ser trocado sozinho.",
+   "infoEn": "Fender bolted to the body with a rubber welt in the joint; it can be replaced on its own.",
+   "faces": 5118,
    "min": [
-    -0.57035,
-    0.37969,
-    0.59937
+    0.23998,
+    0.25315,
+    -1.89554
    ],
    "max": [
-    0.56502,
-    1.07311,
-    1.81548
+    0.77086,
+    0.86515,
+    -0.71023
    ],
    "center": [
-    -0.00266,
-    0.7264,
-    1.20742
+    0.50542,
+    0.55915,
+    -1.30288
+   ],
+   "pivot": [
+    0.50542,
+    0.55915,
+    -1.30288
+   ],
+   "axis": null
+  },
+  {
+   "id": "fender_rear_right",
+   "group": "body",
+   "label": "Para-lama traseiro direito",
+   "labelEn": "Right rear fender",
+   "info": "Para-lama aparafusado à carroceria, com friso de borracha na junta; pode ser trocado sozinho.",
+   "infoEn": "Fender bolted to the body with a rubber welt in the joint; it can be replaced on its own.",
+   "faces": 5118,
+   "min": [
+    -0.77086,
+    0.25315,
+    -1.89554
+   ],
+   "max": [
+    -0.23998,
+    0.86515,
+    -0.71023
+   ],
+   "center": [
+    -0.50542,
+    0.55915,
+    -1.30288
+   ],
+   "pivot": [
+    -0.50542,
+    0.55915,
+    -1.30288
+   ],
+   "axis": null
+  },
+  {
+   "id": "fender_welt_front_left",
+   "group": "body",
+   "label": "Friso de junta do para-lama dianteiro esquerdo",
+   "labelEn": "Left front fender welt",
+   "info": "Cordão que veda a junta entre o para-lama e a carroceria.",
+   "infoEn": "Beading that seals the joint between fender and body.",
+   "faces": 572,
+   "min": [
+    0.26684,
+    0.41828,
+    0.67963
+   ],
+   "max": [
+    0.60606,
+    0.84263,
+    1.68219
+   ],
+   "center": [
+    0.43645,
+    0.63045,
+    1.18091
+   ],
+   "pivot": [
+    0.43645,
+    0.63045,
+    1.18091
+   ],
+   "axis": null
+  },
+  {
+   "id": "fender_welt_front_right",
+   "group": "body",
+   "label": "Friso de junta do para-lama dianteiro direito",
+   "labelEn": "Right front fender welt",
+   "info": "Cordão que veda a junta entre o para-lama e a carroceria.",
+   "infoEn": "Beading that seals the joint between fender and body.",
+   "faces": 572,
+   "min": [
+    -0.60606,
+    0.41828,
+    0.67963
+   ],
+   "max": [
+    -0.26684,
+    0.84263,
+    1.68219
+   ],
+   "center": [
+    -0.43645,
+    0.63045,
+    1.18091
+   ],
+   "pivot": [
+    -0.43645,
+    0.63045,
+    1.18091
+   ],
+   "axis": null
+  },
+  {
+   "id": "fender_welt_rear_left",
+   "group": "body",
+   "label": "Friso de junta do para-lama traseiro esquerdo",
+   "labelEn": "Left rear fender welt",
+   "info": "Cordão que veda a junta entre o para-lama e a carroceria.",
+   "infoEn": "Beading that seals the joint between fender and body.",
+   "faces": 584,
+   "min": [
+    0.32136,
+    0.35132,
+    -1.86872
+   ],
+   "max": [
+    0.71361,
+    0.87287,
+    -0.71085
+   ],
+   "center": [
+    0.51748,
+    0.61209,
+    -1.28979
+   ],
+   "pivot": [
+    0.51748,
+    0.61209,
+    -1.28979
+   ],
+   "axis": null
+  },
+  {
+   "id": "fender_welt_rear_right",
+   "group": "body",
+   "label": "Friso de junta do para-lama traseiro direito",
+   "labelEn": "Right rear fender welt",
+   "info": "Cordão que veda a junta entre o para-lama e a carroceria.",
+   "infoEn": "Beading that seals the joint between fender and body.",
+   "faces": 584,
+   "min": [
+    -0.71361,
+    0.35132,
+    -1.86872
+   ],
+   "max": [
+    -0.32136,
+    0.87287,
+    -0.71085
+   ],
+   "center": [
+    -0.51748,
+    0.61209,
+    -1.28979
+   ],
+   "pivot": [
+    -0.51748,
+    0.61209,
+    -1.28979
+   ],
+   "axis": null
+  },
+  {
+   "id": "windshield",
+   "group": "glass",
+   "label": "Para-brisa",
+   "labelEn": "Windshield",
+   "info": "Vidro plano temperado preso por uma borracha de perfil com filete brilhante.",
+   "infoEn": "Flat toughened glass held by a profiled rubber seal with a bright insert.",
+   "faces": 2500,
+   "min": [
+    -0.4782,
+    1.01434,
+    0.34235
+   ],
+   "max": [
+    0.47838,
+    1.39159,
+    0.69407
+   ],
+   "center": [
+    9e-05,
+    1.20296,
+    0.51821
+   ],
+   "pivot": [
+    9e-05,
+    1.20296,
+    0.51821
+   ],
+   "axis": null
+  },
+  {
+   "id": "windshield_seal",
+   "group": "glass",
+   "label": "Borracha do para-brisa",
+   "labelEn": "Windshield seal",
+   "info": "Borracha que prende o vidro na carroceria, sem cola.",
+   "infoEn": "Rubber seal that holds the glass in the body, without glue.",
+   "faces": 3164,
+   "min": [
+    -0.4926,
+    1.01503,
+    0.33318
+   ],
+   "max": [
+    0.49267,
+    1.40595,
+    0.70778
+   ],
+   "center": [
+    3e-05,
+    1.21049,
+    0.52048
+   ],
+   "pivot": [
+    3e-05,
+    1.21049,
+    0.52048
+   ],
+   "axis": null
+  },
+  {
+   "id": "rear_window",
+   "group": "glass",
+   "label": "Vidro traseiro",
+   "labelEn": "Rear window",
+   "info": "Vidro plano temperado preso por uma borracha de perfil com filete brilhante.",
+   "infoEn": "Flat toughened glass held by a profiled rubber seal with a bright insert.",
+   "faces": 1706,
+   "min": [
+    -0.4537,
+    1.04392,
+    -1.47504
+   ],
+   "max": [
+    0.45371,
+    1.36618,
+    -1.07285
+   ],
+   "center": [
+    0.0,
+    1.20505,
+    -1.27394
    ],
    "pivot": [
     0.0,
-    1.07311,
-    0.59937
+    1.20505,
+    -1.27394
+   ],
+   "axis": null
+  },
+  {
+   "id": "rear_window_seal",
+   "group": "glass",
+   "label": "Borracha do vidro traseiro",
+   "labelEn": "Rear window seal",
+   "info": "Borracha que prende o vidro na carroceria, sem cola.",
+   "infoEn": "Rubber seal that holds the glass in the body, without glue.",
+   "faces": 2688,
+   "min": [
+    -0.46806,
+    1.03786,
+    -1.48968
+   ],
+   "max": [
+    0.46819,
+    1.38034,
+    -1.06206
+   ],
+   "center": [
+    6e-05,
+    1.2091,
+    -1.27587
+   ],
+   "pivot": [
+    6e-05,
+    1.2091,
+    -1.27587
+   ],
+   "axis": null
+  },
+  {
+   "id": "quarter_glass_left",
+   "group": "glass",
+   "label": "Vidro lateral traseiro esquerdo",
+   "labelEn": "Left rear side window",
+   "info": "Vidro plano temperado preso por uma borracha de perfil com filete brilhante.",
+   "infoEn": "Flat toughened glass held by a profiled rubber seal with a bright insert.",
+   "faces": 1152,
+   "min": [
+    0.57955,
+    0.98134,
+    -1.0528
+   ],
+   "max": [
+    0.66465,
+    1.33075,
+    -0.38399
+   ],
+   "center": [
+    0.6221,
+    1.15604,
+    -0.71839
+   ],
+   "pivot": [
+    0.6221,
+    1.15604,
+    -0.71839
+   ],
+   "axis": null
+  },
+  {
+   "id": "quarter_seal_left",
+   "group": "glass",
+   "label": "Borracha do vidro lateral traseiro esquerdo",
+   "labelEn": "Left rear side window seal",
+   "info": "Borracha que prende o vidro lateral traseiro.",
+   "infoEn": "Rubber seal of the rear side window.",
+   "faces": 2296,
+   "min": [
+    0.58103,
+    0.97223,
+    -1.06401
+   ],
+   "max": [
+    0.67736,
+    1.34277,
+    -0.37363
+   ],
+   "center": [
+    0.6292,
+    1.1575,
+    -0.71882
+   ],
+   "pivot": [
+    0.6292,
+    1.1575,
+    -0.71882
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_glass_left",
+   "group": "glass",
+   "label": "Vidro da porta esquerdo",
+   "labelEn": "Left door window",
+   "info": "Vidro de descer, acionado pela manivela da porta.",
+   "infoEn": "Drop glass, wound down by the door crank.",
+   "faces": 954,
+   "min": [
+    0.53986,
+    0.98326,
+    -0.29291
+   ],
+   "max": [
+    0.66246,
+    1.32757,
+    0.2611
+   ],
+   "center": [
+    0.60116,
+    1.15542,
+    -0.0159
+   ],
+   "pivot": [
+    0.60116,
+    1.15542,
+    -0.0159
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "vent_window_left",
+   "group": "glass",
+   "label": "Quebra-vento esquerdo",
+   "labelEn": "Left vent window",
+   "info": "Janelinha triangular giratória, com moldura cromada, que joga ar para dentro da cabine.",
+   "infoEn": "Pivoting triangular window in a chrome frame that scoops air into the cabin.",
+   "faces": 1426,
+   "min": [
+    0.51409,
+    0.97793,
+    0.20395
+   ],
+   "max": [
+    0.63074,
+    1.29009,
+    0.52766
+   ],
+   "center": [
+    0.57242,
+    1.13401,
+    0.36581
+   ],
+   "pivot": [
+    0.57242,
+    1.13401,
+    0.36581
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "door_window_channel_left",
+   "group": "doors",
+   "label": "Canaleta do vidro da porta esquerdo",
+   "labelEn": "Left door window channel",
+   "info": "Canaleta de borracha e feltro em que o vidro da porta corre.",
+   "infoEn": "Rubber and felt channel in which the door glass slides.",
+   "faces": 1386,
+   "min": [
+    0.51733,
+    0.97872,
+    -0.29936
+   ],
+   "max": [
+    0.67467,
+    1.33816,
+    0.53365
+   ],
+   "center": [
+    0.596,
+    1.15844,
+    0.11715
+   ],
+   "pivot": [
+    0.596,
+    1.15844,
+    0.11715
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "quarter_glass_right",
+   "group": "glass",
+   "label": "Vidro lateral traseiro direito",
+   "labelEn": "Right rear side window",
+   "info": "Vidro plano temperado preso por uma borracha de perfil com filete brilhante.",
+   "infoEn": "Flat toughened glass held by a profiled rubber seal with a bright insert.",
+   "faces": 1152,
+   "min": [
+    -0.66465,
+    0.98134,
+    -1.0528
+   ],
+   "max": [
+    -0.57955,
+    1.33075,
+    -0.38399
+   ],
+   "center": [
+    -0.6221,
+    1.15604,
+    -0.71839
+   ],
+   "pivot": [
+    -0.6221,
+    1.15604,
+    -0.71839
+   ],
+   "axis": null
+  },
+  {
+   "id": "quarter_seal_right",
+   "group": "glass",
+   "label": "Borracha do vidro lateral traseiro direito",
+   "labelEn": "Right rear side window seal",
+   "info": "Borracha que prende o vidro lateral traseiro.",
+   "infoEn": "Rubber seal of the rear side window.",
+   "faces": 2296,
+   "min": [
+    -0.67736,
+    0.97223,
+    -1.06401
+   ],
+   "max": [
+    -0.58103,
+    1.34277,
+    -0.37363
+   ],
+   "center": [
+    -0.6292,
+    1.1575,
+    -0.71882
+   ],
+   "pivot": [
+    -0.6292,
+    1.1575,
+    -0.71882
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_glass_right",
+   "group": "glass",
+   "label": "Vidro da porta direito",
+   "labelEn": "Right door window",
+   "info": "Vidro de descer, acionado pela manivela da porta.",
+   "infoEn": "Drop glass, wound down by the door crank.",
+   "faces": 954,
+   "min": [
+    -0.66246,
+    0.98326,
+    -0.29291
+   ],
+   "max": [
+    -0.53986,
+    1.32757,
+    0.2611
+   ],
+   "center": [
+    -0.60116,
+    1.15542,
+    -0.0159
+   ],
+   "pivot": [
+    -0.60116,
+    1.15542,
+    -0.0159
+   ],
+   "axis": null
+  },
+  {
+   "id": "vent_window_right",
+   "group": "glass",
+   "label": "Quebra-vento direito",
+   "labelEn": "Right vent window",
+   "info": "Janelinha triangular giratória, com moldura cromada, que joga ar para dentro da cabine.",
+   "infoEn": "Pivoting triangular window in a chrome frame that scoops air into the cabin.",
+   "faces": 1426,
+   "min": [
+    -0.63074,
+    0.97793,
+    0.20395
+   ],
+   "max": [
+    -0.51409,
+    1.29009,
+    0.52766
+   ],
+   "center": [
+    -0.57242,
+    1.13401,
+    0.36581
+   ],
+   "pivot": [
+    -0.57242,
+    1.13401,
+    0.36581
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_window_channel_right",
+   "group": "doors",
+   "label": "Canaleta do vidro da porta direito",
+   "labelEn": "Right door window channel",
+   "info": "Canaleta de borracha e feltro em que o vidro da porta corre.",
+   "infoEn": "Rubber and felt channel in which the door glass slides.",
+   "faces": 1386,
+   "min": [
+    -0.67467,
+    0.97872,
+    -0.29936
+   ],
+   "max": [
+    -0.51733,
+    1.33816,
+    0.53365
+   ],
+   "center": [
+    -0.596,
+    1.15844,
+    0.11715
+   ],
+   "pivot": [
+    -0.596,
+    1.15844,
+    0.11715
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_hood",
+   "group": "trim",
+   "label": "Friso central do capô",
+   "labelEn": "Hood centre moulding",
+   "info": "Friso de alumínio polido ao longo do centro do capô.",
+   "infoEn": "Polished aluminium moulding along the middle of the hood.",
+   "faces": 1616,
+   "min": [
+    -0.008,
+    0.61305,
+    0.73866
+   ],
+   "max": [
+    0.008,
+    1.06531,
+    1.73301
+   ],
+   "center": [
+    0.0,
+    0.83918,
+    1.23583
+   ],
+   "pivot": [
+    0.0,
+    0.83918,
+    1.23583
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_front_left",
+   "group": "trim",
+   "label": "Friso lateral dianteiro esquerdo",
+   "labelEn": "Left front waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1094,
+   "min": [
+    0.4109,
+    0.8333,
+    0.62111
+   ],
+   "max": [
+    0.59358,
+    0.93224,
+    1.33191
+   ],
+   "center": [
+    0.50224,
+    0.88277,
+    0.97651
+   ],
+   "pivot": [
+    0.50224,
+    0.88277,
+    0.97651
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_front_right",
+   "group": "trim",
+   "label": "Friso lateral dianteiro direito",
+   "labelEn": "Right front waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1094,
+   "min": [
+    -0.59358,
+    0.8333,
+    0.62111
+   ],
+   "max": [
+    -0.4109,
+    0.93224,
+    1.33191
+   ],
+   "center": [
+    -0.50224,
+    0.88277,
+    0.97651
+   ],
+   "pivot": [
+    -0.50224,
+    0.88277,
+    0.97651
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_door_left",
+   "group": "doors",
+   "label": "Friso lateral da porta esquerdo",
+   "labelEn": "Left door waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1346,
+   "min": [
+    0.58931,
+    0.91604,
+    -0.31252
+   ],
+   "max": [
+    0.68918,
+    0.93289,
+    0.57899
+   ],
+   "center": [
+    0.63925,
+    0.92446,
+    0.13324
+   ],
+   "pivot": [
+    0.63925,
+    0.92446,
+    0.13324
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "molding_door_right",
+   "group": "doors",
+   "label": "Friso lateral da porta direito",
+   "labelEn": "Right door waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1346,
+   "min": [
+    -0.68918,
+    0.91604,
+    -0.31252
+   ],
+   "max": [
+    -0.58931,
+    0.93289,
+    0.57899
+   ],
+   "center": [
+    -0.63925,
+    0.92446,
+    0.13324
+   ],
+   "pivot": [
+    -0.63925,
+    0.92446,
+    0.13324
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_quarter_left",
+   "group": "trim",
+   "label": "Friso lateral traseiro esquerdo",
+   "labelEn": "Left rear waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1220,
+   "min": [
+    0.59967,
+    0.89626,
+    -1.16627
+   ],
+   "max": [
+    0.69682,
+    0.93351,
+    -0.35757
+   ],
+   "center": [
+    0.64824,
+    0.91488,
+    -0.76192
+   ],
+   "pivot": [
+    0.64824,
+    0.91488,
+    -0.76192
+   ],
+   "axis": null
+  },
+  {
+   "id": "molding_quarter_right",
+   "group": "trim",
+   "label": "Friso lateral traseiro direito",
+   "labelEn": "Right rear waist moulding",
+   "info": "Friso de alumínio polido na linha de cintura.",
+   "infoEn": "Polished aluminium moulding on the waist line.",
+   "faces": 1220,
+   "min": [
+    -0.69682,
+    0.89626,
+    -1.16627
+   ],
+   "max": [
+    -0.59967,
+    0.93351,
+    -0.35757
+   ],
+   "center": [
+    -0.64824,
+    0.91488,
+    -0.76192
+   ],
+   "pivot": [
+    -0.64824,
+    0.91488,
+    -0.76192
+   ],
+   "axis": null
+  },
+  {
+   "id": "running_board_left",
+   "group": "body",
+   "label": "Estribo esquerdo",
+   "labelEn": "Left running board",
+   "info": "Estribo de aço com tapete de borracha frisado e friso brilhante, entre os dois para-lamas.",
+   "infoEn": "Steel running board with a ribbed rubber mat and a bright strip, between the two fenders.",
+   "faces": 4228,
+   "min": [
+    0.64912,
+    0.274,
+    -0.76501
+   ],
+   "max": [
+    0.77,
+    0.3035,
+    0.70501
+   ],
+   "center": [
+    0.70956,
+    0.28875,
+    -0.03
+   ],
+   "pivot": [
+    0.70956,
+    0.28875,
+    -0.03
+   ],
+   "axis": null
+  },
+  {
+   "id": "running_board_right",
+   "group": "body",
+   "label": "Estribo direito",
+   "labelEn": "Right running board",
+   "info": "Estribo de aço com tapete de borracha frisado e friso brilhante, entre os dois para-lamas.",
+   "infoEn": "Steel running board with a ribbed rubber mat and a bright strip, between the two fenders.",
+   "faces": 4228,
+   "min": [
+    -0.77,
+    0.274,
+    -0.76501
+   ],
+   "max": [
+    -0.64912,
+    0.3035,
+    0.70501
+   ],
+   "center": [
+    -0.70956,
+    0.28875,
+    -0.03
+   ],
+   "pivot": [
+    -0.70956,
+    0.28875,
+    -0.03
+   ],
+   "axis": null
+  },
+  {
+   "id": "headliner",
+   "group": "interior",
+   "label": "Forro do teto",
+   "labelEn": "Headliner",
+   "info": "Forro de courvin claro que reveste o teto e as colunas por dentro.",
+   "infoEn": "Light leatherette lining that covers the roof and the pillars inside.",
+   "faces": 1545,
+   "min": [
+    -0.66152,
+    0.9638,
+    -1.28295
+   ],
+   "max": [
+    0.66147,
+    1.48514,
+    0.59924
+   ],
+   "center": [
+    -2e-05,
+    1.22447,
+    -0.34185
+   ],
+   "pivot": [
+    -2e-05,
+    1.22447,
+    -0.34185
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_card_left",
+   "group": "doors",
+   "label": "Forração da porta esquerda",
+   "labelEn": "Left door card",
+   "info": "Lateral interna da porta em courvin, com descansa-braço, manivela do vidro e maçaneta interna.",
+   "infoEn": "Leatherette inner door panel with armrest, window crank and inner handle.",
+   "faces": 1948,
+   "min": [
+    0.55898,
+    0.44774,
+    -0.29402
+   ],
+   "max": [
+    0.68527,
+    0.94572,
+    0.54809
+   ],
+   "center": [
+    0.62213,
+    0.69673,
+    0.12703
+   ],
+   "pivot": [
+    0.62213,
+    0.69673,
+    0.12703
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "quarter_trim_left",
+   "group": "interior",
+   "label": "Forração lateral traseira esquerda",
+   "labelEn": "Left rear side trim",
+   "info": "Painel de courvin ao lado do banco traseiro.",
+   "infoEn": "Leatherette panel beside the rear seat.",
+   "faces": 162,
+   "min": [
+    0.60688,
+    0.43154,
+    -1.04058
+   ],
+   "max": [
+    0.70811,
+    0.95964,
+    -0.36394
+   ],
+   "center": [
+    0.65749,
+    0.69559,
+    -0.70226
+   ],
+   "pivot": [
+    0.65749,
+    0.69559,
+    -0.70226
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_card_right",
+   "group": "doors",
+   "label": "Forração da porta direita",
+   "labelEn": "Right door card",
+   "info": "Lateral interna da porta em courvin, com descansa-braço, manivela do vidro e maçaneta interna.",
+   "infoEn": "Leatherette inner door panel with armrest, window crank and inner handle.",
+   "faces": 1948,
+   "min": [
+    -0.68527,
+    0.44774,
+    -0.29402
+   ],
+   "max": [
+    -0.55898,
+    0.94572,
+    0.54809
+   ],
+   "center": [
+    -0.62213,
+    0.69673,
+    0.12703
+   ],
+   "pivot": [
+    -0.62213,
+    0.69673,
+    0.12703
+   ],
+   "axis": null
+  },
+  {
+   "id": "quarter_trim_right",
+   "group": "interior",
+   "label": "Forração lateral traseira direita",
+   "labelEn": "Right rear side trim",
+   "info": "Painel de courvin ao lado do banco traseiro.",
+   "infoEn": "Leatherette panel beside the rear seat.",
+   "faces": 162,
+   "min": [
+    -0.70811,
+    0.43154,
+    -1.04058
+   ],
+   "max": [
+    -0.60688,
+    0.95964,
+    -0.36394
+   ],
+   "center": [
+    -0.65749,
+    0.69559,
+    -0.70226
+   ],
+   "pivot": [
+    -0.65749,
+    0.69559,
+    -0.70226
+   ],
+   "axis": null
+  },
+  {
+   "id": "tyre_front_left",
+   "group": "wheels",
+   "label": "Pneu dianteiro esquerdo",
+   "labelEn": "Front left tyre",
+   "info": "Pneu diagonal 5.60-15 com faixa branca estreita; 643 mm de diâmetro.",
+   "infoEn": "5.60-15 crossply tyre with a narrow whitewall; 643 mm in diameter.",
+   "faces": 12896,
+   "min": [
+    0.57781,
+    0.0,
+    0.8785
+   ],
+   "max": [
+    0.72719,
+    0.643,
+    1.5215
+   ],
+   "center": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_left"
+  },
+  {
+   "id": "wheel_front_left",
+   "group": "wheels",
+   "label": "Roda dianteira esquerda",
+   "labelEn": "Front left wheel",
+   "info": "Roda de aço 4J x 15, cinco parafusos em círculo de 205 mm, aro branco-pérola e centro preto.",
+   "infoEn": "4J x 15 steel wheel, five bolts on a 205 mm circle, pearl-white rim and black centre.",
+   "faces": 11520,
+   "min": [
+    0.5894,
+    0.1175,
+    0.996
+   ],
+   "max": [
+    0.7156,
+    0.5255,
+    1.404
+   ],
+   "center": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_left"
+  },
+  {
+   "id": "hubcap_front_left",
+   "group": "wheels",
+   "label": "Calota dianteira esquerda",
+   "labelEn": "Front left hubcap",
+   "info": "Calota cromada abaulada, presa por pressão em cinco grampos da roda.",
+   "infoEn": "Domed chrome hubcap, snapped onto five spring clips on the wheel.",
+   "faces": 4120,
+   "min": [
+    0.6925,
+    0.1965,
+    1.075
+   ],
+   "max": [
+    0.7501,
+    0.4465,
+    1.325
+   ],
+   "center": [
+    0.7213,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_left"
+  },
+  {
+   "id": "brake_drum_front_left",
+   "group": "mechanical",
+   "label": "Tambor de freio dianteiro esquerdo",
+   "labelEn": "Front left brake drum",
+   "info": "Tambor de freio de 230 mm de diâmetro interno; a roda é parafusada direto nele.",
+   "infoEn": "Brake drum, 230 mm inner diameter; the wheel bolts straight onto it.",
+   "faces": 2560,
+   "min": [
+    0.6245,
+    0.1905,
+    1.069
+   ],
+   "max": [
+    0.7365,
+    0.4525,
+    1.331
+   ],
+   "center": [
+    0.6805,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_left"
+  },
+  {
+   "id": "brake_plate_front_left",
+   "group": "mechanical",
+   "label": "Espelho de freio dianteiro esquerdo",
+   "labelEn": "Front left brake backing plate",
+   "info": "Espelho fixo que segura as sapatas e o cilindro de freio.",
+   "infoEn": "Fixed backing plate that carries the brake shoes and wheel cylinder.",
+   "faces": 768,
+   "min": [
+    0.6185,
+    0.1875,
+    1.066
+   ],
+   "max": [
+    0.6305,
+    0.4555,
+    1.334
+   ],
+   "center": [
+    0.6245,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "steering_knuckle_left"
+  },
+  {
+   "id": "tyre_front_right",
+   "group": "wheels",
+   "label": "Pneu dianteiro direito",
+   "labelEn": "Front right tyre",
+   "info": "Pneu diagonal 5.60-15 com faixa branca estreita; 643 mm de diâmetro.",
+   "infoEn": "5.60-15 crossply tyre with a narrow whitewall; 643 mm in diameter.",
+   "faces": 12896,
+   "min": [
+    -0.72719,
+    0.0,
+    0.8785
+   ],
+   "max": [
+    -0.57781,
+    0.643,
+    1.5215
+   ],
+   "center": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_right"
+  },
+  {
+   "id": "wheel_front_right",
+   "group": "wheels",
+   "label": "Roda dianteira direita",
+   "labelEn": "Front right wheel",
+   "info": "Roda de aço 4J x 15, cinco parafusos em círculo de 205 mm, aro branco-pérola e centro preto.",
+   "infoEn": "4J x 15 steel wheel, five bolts on a 205 mm circle, pearl-white rim and black centre.",
+   "faces": 11520,
+   "min": [
+    -0.7156,
+    0.1175,
+    0.996
+   ],
+   "max": [
+    -0.5894,
+    0.5255,
+    1.404
+   ],
+   "center": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_right"
+  },
+  {
+   "id": "hubcap_front_right",
+   "group": "wheels",
+   "label": "Calota dianteira direita",
+   "labelEn": "Front right hubcap",
+   "info": "Calota cromada abaulada, presa por pressão em cinco grampos da roda.",
+   "infoEn": "Domed chrome hubcap, snapped onto five spring clips on the wheel.",
+   "faces": 4120,
+   "min": [
+    -0.7501,
+    0.1965,
+    1.075
+   ],
+   "max": [
+    -0.6925,
+    0.4465,
+    1.325
+   ],
+   "center": [
+    -0.7213,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_right"
+  },
+  {
+   "id": "brake_drum_front_right",
+   "group": "mechanical",
+   "label": "Tambor de freio dianteiro direito",
+   "labelEn": "Front right brake drum",
+   "info": "Tambor de freio de 230 mm de diâmetro interno; a roda é parafusada direto nele.",
+   "infoEn": "Brake drum, 230 mm inner diameter; the wheel bolts straight onto it.",
+   "faces": 2560,
+   "min": [
+    -0.7365,
+    0.1905,
+    1.069
+   ],
+   "max": [
+    -0.6245,
+    0.4525,
+    1.331
+   ],
+   "center": [
+    -0.6805,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_front_right"
+  },
+  {
+   "id": "brake_plate_front_right",
+   "group": "mechanical",
+   "label": "Espelho de freio dianteiro direito",
+   "labelEn": "Front right brake backing plate",
+   "info": "Espelho fixo que segura as sapatas e o cilindro de freio.",
+   "infoEn": "Fixed backing plate that carries the brake shoes and wheel cylinder.",
+   "faces": 768,
+   "min": [
+    -0.6305,
+    0.1875,
+    1.066
+   ],
+   "max": [
+    -0.6185,
+    0.4555,
+    1.334
+   ],
+   "center": [
+    -0.6245,
+    0.3215,
+    1.2
+   ],
+   "pivot": [
+    -0.6525,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "steering_knuckle_right"
+  },
+  {
+   "id": "tyre_rear_left",
+   "group": "wheels",
+   "label": "Pneu traseiro esquerdo",
+   "labelEn": "Rear left tyre",
+   "info": "Pneu diagonal 5.60-15 com faixa branca estreita; 643 mm de diâmetro.",
+   "infoEn": "5.60-15 crossply tyre with a narrow whitewall; 643 mm in diameter.",
+   "faces": 12896,
+   "min": [
+    0.56931,
+    0.0,
+    -1.5215
+   ],
+   "max": [
+    0.71869,
+    0.643,
+    -0.8785
+   ],
+   "center": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_left"
+  },
+  {
+   "id": "wheel_rear_left",
+   "group": "wheels",
+   "label": "Roda traseira esquerda",
+   "labelEn": "Rear left wheel",
+   "info": "Roda de aço 4J x 15, cinco parafusos em círculo de 205 mm, aro branco-pérola e centro preto.",
+   "infoEn": "4J x 15 steel wheel, five bolts on a 205 mm circle, pearl-white rim and black centre.",
+   "faces": 11520,
+   "min": [
+    0.5809,
+    0.1175,
+    -1.404
+   ],
+   "max": [
+    0.7071,
+    0.5255,
+    -0.996
+   ],
+   "center": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_left"
+  },
+  {
+   "id": "hubcap_rear_left",
+   "group": "wheels",
+   "label": "Calota traseira esquerda",
+   "labelEn": "Rear left hubcap",
+   "info": "Calota cromada abaulada, presa por pressão em cinco grampos da roda.",
+   "infoEn": "Domed chrome hubcap, snapped onto five spring clips on the wheel.",
+   "faces": 4120,
+   "min": [
+    0.684,
+    0.1965,
+    -1.325
+   ],
+   "max": [
+    0.7416,
+    0.4465,
+    -1.075
+   ],
+   "center": [
+    0.7128,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_left"
+  },
+  {
+   "id": "brake_drum_rear_left",
+   "group": "mechanical",
+   "label": "Tambor de freio traseiro esquerdo",
+   "labelEn": "Rear left brake drum",
+   "info": "Tambor de freio de 230 mm de diâmetro interno; a roda é parafusada direto nele.",
+   "infoEn": "Brake drum, 230 mm inner diameter; the wheel bolts straight onto it.",
+   "faces": 2560,
+   "min": [
+    0.616,
+    0.1905,
+    -1.331
+   ],
+   "max": [
+    0.728,
+    0.4525,
+    -1.069
+   ],
+   "center": [
+    0.672,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_left"
+  },
+  {
+   "id": "brake_plate_rear_left",
+   "group": "mechanical",
+   "label": "Espelho de freio traseiro esquerdo",
+   "labelEn": "Rear left brake backing plate",
+   "info": "Espelho fixo que segura as sapatas e o cilindro de freio.",
+   "infoEn": "Fixed backing plate that carries the brake shoes and wheel cylinder.",
+   "faces": 768,
+   "min": [
+    0.61,
+    0.1875,
+    -1.334
+   ],
+   "max": [
+    0.622,
+    0.4555,
+    -1.066
+   ],
+   "center": [
+    0.616,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.644,
+    0.3215,
+    -1.2
    ],
    "axis": [
     1.0,
@@ -419,205 +1778,3630 @@
    ]
   },
   {
-   "id": "indicator_front_left",
-   "group": "trim",
-   "label": "Pisca dianteiro esquerdo",
-   "descriptionKey": "Pisca dianteiro esquerdo",
-   "sourceObject": "tripo-h3.5",
-   "faces": 5654,
+   "id": "tyre_rear_right",
+   "group": "wheels",
+   "label": "Pneu traseiro direito",
+   "labelEn": "Rear right tyre",
+   "info": "Pneu diagonal 5.60-15 com faixa branca estreita; 643 mm de diâmetro.",
+   "infoEn": "5.60-15 crossply tyre with a narrow whitewall; 643 mm in diameter.",
+   "faces": 12896,
    "min": [
-    0.43554,
-    0.81898,
-    1.2091
+    -0.71869,
+    0.0,
+    -1.5215
    ],
    "max": [
-    0.53733,
-    0.87295,
-    1.3692
+    -0.56931,
+    0.643,
+    -0.8785
    ],
    "center": [
-    0.48643,
-    0.84597,
-    1.28915
+    -0.644,
+    0.3215,
+    -1.2
    ],
    "pivot": [
-    0.48643,
-    0.84597,
-    1.28915
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_right"
+  },
+  {
+   "id": "wheel_rear_right",
+   "group": "wheels",
+   "label": "Roda traseira direita",
+   "labelEn": "Rear right wheel",
+   "info": "Roda de aço 4J x 15, cinco parafusos em círculo de 205 mm, aro branco-pérola e centro preto.",
+   "infoEn": "4J x 15 steel wheel, five bolts on a 205 mm circle, pearl-white rim and black centre.",
+   "faces": 11520,
+   "min": [
+    -0.7071,
+    0.1175,
+    -1.404
+   ],
+   "max": [
+    -0.5809,
+    0.5255,
+    -0.996
+   ],
+   "center": [
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_right"
+  },
+  {
+   "id": "hubcap_rear_right",
+   "group": "wheels",
+   "label": "Calota traseira direita",
+   "labelEn": "Rear right hubcap",
+   "info": "Calota cromada abaulada, presa por pressão em cinco grampos da roda.",
+   "infoEn": "Domed chrome hubcap, snapped onto five spring clips on the wheel.",
+   "faces": 4120,
+   "min": [
+    -0.7416,
+    0.1965,
+    -1.325
+   ],
+   "max": [
+    -0.684,
+    0.4465,
+    -1.075
+   ],
+   "center": [
+    -0.7128,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_right"
+  },
+  {
+   "id": "brake_drum_rear_right",
+   "group": "mechanical",
+   "label": "Tambor de freio traseiro direito",
+   "labelEn": "Rear right brake drum",
+   "info": "Tambor de freio de 230 mm de diâmetro interno; a roda é parafusada direto nele.",
+   "infoEn": "Brake drum, 230 mm inner diameter; the wheel bolts straight onto it.",
+   "faces": 2560,
+   "min": [
+    -0.728,
+    0.1905,
+    -1.331
+   ],
+   "max": [
+    -0.616,
+    0.4525,
+    -1.069
+   ],
+   "center": [
+    -0.672,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "rig": "wheel_rear_right"
+  },
+  {
+   "id": "brake_plate_rear_right",
+   "group": "mechanical",
+   "label": "Espelho de freio traseiro direito",
+   "labelEn": "Rear right brake backing plate",
+   "info": "Espelho fixo que segura as sapatas e o cilindro de freio.",
+   "infoEn": "Fixed backing plate that carries the brake shoes and wheel cylinder.",
+   "faces": 768,
+   "min": [
+    -0.622,
+    0.1875,
+    -1.334
+   ],
+   "max": [
+    -0.61,
+    0.4555,
+    -1.066
+   ],
+   "center": [
+    -0.616,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    -0.644,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "bumper_front",
+   "group": "trim",
+   "label": "Para-choque dianteiro",
+   "labelEn": "Front bumper",
+   "info": "Lâmina de aço cromado do modelo europeu, curvada para acompanhar a carroceria.",
+   "infoEn": "Chrome-plated steel blade of the European model, curved to follow the body.",
+   "faces": 3748,
+   "min": [
+    -0.685,
+    0.355,
+    1.71493
+   ],
+   "max": [
+    0.685,
+    0.455,
+    1.93997
+   ],
+   "center": [
+    0.0,
+    0.405,
+    1.82745
+   ],
+   "pivot": [
+    0.0,
+    0.405,
+    1.82745
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_guard_front_left",
+   "group": "trim",
+   "label": "Garra esquerda do para-choque dianteiro",
+   "labelEn": "Left front bumper overrider",
+   "info": "Protetor vertical cromado que abraça a lâmina e recebe o primeiro toque.",
+   "infoEn": "Vertical chrome guard that wraps the blade and takes the first knock.",
+   "faces": 700,
+   "min": [
+    0.29165,
+    0.322,
+    1.86158
+   ],
+   "max": [
+    0.36522,
+    0.522,
+    1.9401
+   ],
+   "center": [
+    0.32844,
+    0.422,
+    1.90084
+   ],
+   "pivot": [
+    0.32844,
+    0.422,
+    1.90084
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_bracket_front_left",
+   "group": "trim",
+   "label": "Suporte esquerdo do para-choque dianteiro",
+   "labelEn": "Left front bumper bracket",
+   "info": "Braço de aço que atravessa a lataria e prende a lâmina à estrutura do carro.",
+   "infoEn": "Steel arm that passes through the body and ties the blade to the car's frame.",
+   "faces": 616,
+   "min": [
+    0.18837,
+    0.386,
+    1.65983
+   ],
+   "max": [
+    0.35611,
+    0.43428,
+    1.92036
+   ],
+   "center": [
+    0.27224,
+    0.41014,
+    1.79009
+   ],
+   "pivot": [
+    0.27224,
+    0.41014,
+    1.79009
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_guard_front_right",
+   "group": "trim",
+   "label": "Garra direita do para-choque dianteiro",
+   "labelEn": "Right front bumper overrider",
+   "info": "Protetor vertical cromado que abraça a lâmina e recebe o primeiro toque.",
+   "infoEn": "Vertical chrome guard that wraps the blade and takes the first knock.",
+   "faces": 700,
+   "min": [
+    -0.36522,
+    0.322,
+    1.86158
+   ],
+   "max": [
+    -0.29165,
+    0.522,
+    1.9401
+   ],
+   "center": [
+    -0.32844,
+    0.422,
+    1.90084
+   ],
+   "pivot": [
+    -0.32844,
+    0.422,
+    1.90084
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_bracket_front_right",
+   "group": "trim",
+   "label": "Suporte direito do para-choque dianteiro",
+   "labelEn": "Right front bumper bracket",
+   "info": "Braço de aço que atravessa a lataria e prende a lâmina à estrutura do carro.",
+   "infoEn": "Steel arm that passes through the body and ties the blade to the car's frame.",
+   "faces": 616,
+   "min": [
+    -0.35611,
+    0.386,
+    1.65983
+   ],
+   "max": [
+    -0.18837,
+    0.43428,
+    1.92036
+   ],
+   "center": [
+    -0.27224,
+    0.41014,
+    1.79009
+   ],
+   "pivot": [
+    -0.27224,
+    0.41014,
+    1.79009
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_rear",
+   "group": "trim",
+   "label": "Para-choque traseiro",
+   "labelEn": "Rear bumper",
+   "info": "Lâmina de aço cromado do modelo europeu, curvada para acompanhar a carroceria.",
+   "infoEn": "Chrome-plated steel blade of the European model, curved to follow the body.",
+   "faces": 3748,
+   "min": [
+    -0.715,
+    0.355,
+    -2.12996
+   ],
+   "max": [
+    0.715,
+    0.455,
+    -1.86828
+   ],
+   "center": [
+    0.0,
+    0.405,
+    -1.99912
+   ],
+   "pivot": [
+    0.0,
+    0.405,
+    -1.99912
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_guard_rear_left",
+   "group": "trim",
+   "label": "Garra esquerda do para-choque traseiro",
+   "labelEn": "Left rear bumper overrider",
+   "info": "Protetor vertical cromado que abraça a lâmina e recebe o primeiro toque.",
+   "infoEn": "Vertical chrome guard that wraps the blade and takes the first knock.",
+   "faces": 700,
+   "min": [
+    0.29165,
+    0.322,
+    -2.1301
+   ],
+   "max": [
+    0.36522,
+    0.522,
+    -2.05158
+   ],
+   "center": [
+    0.32844,
+    0.422,
+    -2.09084
+   ],
+   "pivot": [
+    0.32844,
+    0.422,
+    -2.09084
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_bracket_rear_left",
+   "group": "trim",
+   "label": "Suporte esquerdo do para-choque traseiro",
+   "labelEn": "Left rear bumper bracket",
+   "info": "Braço de aço que atravessa a lataria e prende a lâmina à estrutura do carro.",
+   "infoEn": "Steel arm that passes through the body and ties the blade to the car's frame.",
+   "faces": 616,
+   "min": [
+    0.18837,
+    0.386,
+    -2.11036
+   ],
+   "max": [
+    0.35611,
+    0.43428,
+    -1.84983
+   ],
+   "center": [
+    0.27224,
+    0.41014,
+    -1.98009
+   ],
+   "pivot": [
+    0.27224,
+    0.41014,
+    -1.98009
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_guard_rear_right",
+   "group": "trim",
+   "label": "Garra direita do para-choque traseiro",
+   "labelEn": "Right rear bumper overrider",
+   "info": "Protetor vertical cromado que abraça a lâmina e recebe o primeiro toque.",
+   "infoEn": "Vertical chrome guard that wraps the blade and takes the first knock.",
+   "faces": 700,
+   "min": [
+    -0.36522,
+    0.322,
+    -2.1301
+   ],
+   "max": [
+    -0.29165,
+    0.522,
+    -2.05158
+   ],
+   "center": [
+    -0.32844,
+    0.422,
+    -2.09084
+   ],
+   "pivot": [
+    -0.32844,
+    0.422,
+    -2.09084
+   ],
+   "axis": null
+  },
+  {
+   "id": "bumper_bracket_rear_right",
+   "group": "trim",
+   "label": "Suporte direito do para-choque traseiro",
+   "labelEn": "Right rear bumper bracket",
+   "info": "Braço de aço que atravessa a lataria e prende a lâmina à estrutura do carro.",
+   "infoEn": "Steel arm that passes through the body and ties the blade to the car's frame.",
+   "faces": 616,
+   "min": [
+    -0.35611,
+    0.386,
+    -2.11036
+   ],
+   "max": [
+    -0.18837,
+    0.43428,
+    -1.84983
+   ],
+   "center": [
+    -0.27224,
+    0.41014,
+    -1.98009
+   ],
+   "pivot": [
+    -0.27224,
+    0.41014,
+    -1.98009
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_left",
+   "group": "trim",
+   "label": "Lente do farol esquerdo",
+   "labelEn": "Left headlight lens",
+   "info": "Lente de vidro abaulada e inclinada, com prismas verticais por dentro, e a lâmpada atrás dela.",
+   "infoEn": "Sloping domed glass lens with vertical prisms inside, and the bulb behind it.",
+   "faces": 3536,
+   "min": [
+    0.39268,
+    0.5651,
+    1.51261
+   ],
+   "max": [
+    0.58376,
+    0.73818,
+    1.68056
+   ],
+   "center": [
+    0.48822,
+    0.65164,
+    1.59659
+   ],
+   "pivot": [
+    0.48845,
+    0.65462,
+    1.64184
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_right",
+   "group": "trim",
+   "label": "Lente do farol direito",
+   "labelEn": "Right headlight lens",
+   "info": "Lente de vidro abaulada e inclinada, com prismas verticais por dentro, e a lâmpada atrás dela.",
+   "infoEn": "Sloping domed glass lens with vertical prisms inside, and the bulb behind it.",
+   "faces": 3536,
+   "min": [
+    -0.58376,
+    0.5651,
+    1.51261
+   ],
+   "max": [
+    -0.39268,
+    0.73818,
+    1.68056
+   ],
+   "center": [
+    -0.48822,
+    0.65164,
+    1.59659
+   ],
+   "pivot": [
+    -0.48845,
+    0.65462,
+    1.64184
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_rim_left",
+   "group": "trim",
+   "label": "Aro do farol esquerdo",
+   "labelEn": "Left headlight rim",
+   "info": "Aro cromado que cobre a abertura do para-lama e prende a lente por um parafuso embaixo.",
+   "infoEn": "Chrome rim that covers the opening in the fender and holds the lens with one screw at the bottom.",
+   "faces": 2196,
+   "min": [
+    0.3731,
+    0.53285,
+    1.5798
+   ],
+   "max": [
+    0.60295,
+    0.75387,
+    1.68925
+   ],
+   "center": [
+    0.48803,
+    0.64336,
+    1.63453
+   ],
+   "pivot": [
+    0.48803,
+    0.64336,
+    1.63453
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_rim_right",
+   "group": "trim",
+   "label": "Aro do farol direito",
+   "labelEn": "Right headlight rim",
+   "info": "Aro cromado que cobre a abertura do para-lama e prende a lente por um parafuso embaixo.",
+   "infoEn": "Chrome rim that covers the opening in the fender and holds the lens with one screw at the bottom.",
+   "faces": 2196,
+   "min": [
+    -0.60295,
+    0.53285,
+    1.5798
+   ],
+   "max": [
+    -0.3731,
+    0.75387,
+    1.68925
+   ],
+   "center": [
+    -0.48803,
+    0.64336,
+    1.63453
+   ],
+   "pivot": [
+    -0.48803,
+    0.64336,
+    1.63453
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_bowl_left",
+   "group": "trim",
+   "label": "Refletor do farol esquerdo",
+   "labelEn": "Left headlight reflector",
+   "info": "Refletor parabólico apontado para a frente, dentro da carcaça de aço que entra no para-lama.",
+   "infoEn": "Parabolic reflector aimed straight ahead, inside the steel bowl that goes into the fender.",
+   "faces": 4536,
+   "min": [
+    0.38528,
+    0.51964,
+    1.48239
+   ],
+   "max": [
+    0.58793,
+    0.73934,
+    1.67317
+   ],
+   "center": [
+    0.4866,
+    0.62949,
+    1.57778
+   ],
+   "pivot": [
+    0.4866,
+    0.62949,
+    1.57778
+   ],
+   "axis": null
+  },
+  {
+   "id": "headlight_bowl_right",
+   "group": "trim",
+   "label": "Refletor do farol direito",
+   "labelEn": "Right headlight reflector",
+   "info": "Refletor parabólico apontado para a frente, dentro da carcaça de aço que entra no para-lama.",
+   "infoEn": "Parabolic reflector aimed straight ahead, inside the steel bowl that goes into the fender.",
+   "faces": 4536,
+   "min": [
+    -0.58793,
+    0.51964,
+    1.48239
+   ],
+   "max": [
+    -0.38528,
+    0.73934,
+    1.67317
+   ],
+   "center": [
+    -0.4866,
+    0.62949,
+    1.57778
+   ],
+   "pivot": [
+    -0.4866,
+    0.62949,
+    1.57778
+   ],
+   "axis": null
+  },
+  {
+   "id": "indicator_front_left",
+   "group": "trim",
+   "label": "Lente do pisca dianteiro esquerdo",
+   "labelEn": "Left front indicator lens",
+   "info": "Lente âmbar que forma o nariz do pisca em cima do para-lama.",
+   "infoEn": "Amber lens that forms the nose of the indicator on top of the fender.",
+   "faces": 436,
+   "min": [
+    0.45325,
+    0.83298,
+    1.28017
+   ],
+   "max": [
+    0.52044,
+    0.87521,
+    1.33893
+   ],
+   "center": [
+    0.48684,
+    0.85409,
+    1.30955
+   ],
+   "pivot": [
+    0.48514,
+    0.85528,
+    1.31111
    ],
    "axis": null
   },
   {
    "id": "indicator_front_right",
    "group": "trim",
-   "label": "Pisca dianteiro direito",
-   "descriptionKey": "Pisca dianteiro direito",
-   "sourceObject": "tripo-h3.5",
-   "faces": 5050,
+   "label": "Lente do pisca dianteiro direito",
+   "labelEn": "Right front indicator lens",
+   "info": "Lente âmbar que forma o nariz do pisca em cima do para-lama.",
+   "infoEn": "Amber lens that forms the nose of the indicator on top of the fender.",
+   "faces": 436,
    "min": [
-    -0.53067,
-    0.81989,
-    1.21506
+    -0.52044,
+    0.83298,
+    1.28017
    ],
    "max": [
-    -0.43695,
-    0.87144,
-    1.36734
+    -0.45325,
+    0.87521,
+    1.33893
    ],
    "center": [
-    -0.48381,
-    0.84567,
-    1.2912
+    -0.48684,
+    0.85409,
+    1.30955
    ],
    "pivot": [
-    -0.48381,
-    0.84567,
-    1.2912
+    -0.48514,
+    0.85528,
+    1.31111
    ],
    "axis": null
   },
   {
-   "id": "interior_trim",
-   "group": "interior",
-   "label": "Painel, tapetes e comandos",
-   "descriptionKey": "Painel, tapetes e comandos",
-   "sourceObject": "tripo-h3.5",
-   "faces": 193978,
+   "id": "indicator_base_left",
+   "group": "trim",
+   "label": "Base do pisca dianteiro esquerdo",
+   "labelEn": "Left front indicator housing",
+   "info": "Carcaça cromada em gota, assentada no para-lama sobre uma junta de borracha.",
+   "infoEn": "Chrome teardrop housing, seated on the fender over a rubber gasket.",
+   "faces": 1268,
    "min": [
-    -0.61513,
-    0.36806,
-    -0.87615
+    0.44852,
+    0.82707,
+    1.18821
    ],
    "max": [
-    0.61999,
-    1.38126,
-    0.81294
+    0.52581,
+    0.87466,
+    1.34428
    ],
    "center": [
-    0.00243,
-    0.87466,
-    -0.0316
+    0.48717,
+    0.85086,
+    1.26625
    ],
    "pivot": [
-    0.00243,
+    0.48717,
+    0.85086,
+    1.26625
+   ],
+   "axis": null
+  },
+  {
+   "id": "indicator_base_right",
+   "group": "trim",
+   "label": "Base do pisca dianteiro direito",
+   "labelEn": "Right front indicator housing",
+   "info": "Carcaça cromada em gota, assentada no para-lama sobre uma junta de borracha.",
+   "infoEn": "Chrome teardrop housing, seated on the fender over a rubber gasket.",
+   "faces": 1268,
+   "min": [
+    -0.52581,
+    0.82707,
+    1.18821
+   ],
+   "max": [
+    -0.44852,
     0.87466,
-    -0.0316
+    1.34428
+   ],
+   "center": [
+    -0.48717,
+    0.85086,
+    1.26625
+   ],
+   "pivot": [
+    -0.48717,
+    0.85086,
+    1.26625
+   ],
+   "axis": null
+  },
+  {
+   "id": "taillight_left",
+   "group": "trim",
+   "label": "Lente da lanterna esquerda",
+   "labelEn": "Left tail light lens",
+   "info": "Lente de 1962 a 1967: seta âmbar em cima, lanterna e freio vermelhos embaixo.",
+   "infoEn": "Lens of 1962 to 1967: amber indicator on top, red tail and brake lamp below.",
+   "faces": 780,
+   "min": [
+    0.50619,
+    0.51457,
+    -1.83557
+   ],
+   "max": [
+    0.58646,
+    0.62385,
+    -1.79317
+   ],
+   "center": [
+    0.54632,
+    0.56921,
+    -1.81437
+   ],
+   "pivot": [
+    0.54709,
+    0.57146,
+    -1.81812
+   ],
+   "axis": null
+  },
+  {
+   "id": "taillight_right",
+   "group": "trim",
+   "label": "Lente da lanterna direita",
+   "labelEn": "Right tail light lens",
+   "info": "Lente de 1962 a 1967: seta âmbar em cima, lanterna e freio vermelhos embaixo.",
+   "infoEn": "Lens of 1962 to 1967: amber indicator on top, red tail and brake lamp below.",
+   "faces": 780,
+   "min": [
+    -0.58646,
+    0.51457,
+    -1.83557
+   ],
+   "max": [
+    -0.50619,
+    0.62385,
+    -1.79317
+   ],
+   "center": [
+    -0.54632,
+    0.56921,
+    -1.81437
+   ],
+   "pivot": [
+    -0.54709,
+    0.57146,
+    -1.81812
+   ],
+   "axis": null
+  },
+  {
+   "id": "taillight_housing_left",
+   "group": "trim",
+   "label": "Carcaça da lanterna esquerda",
+   "labelEn": "Left tail light housing",
+   "info": "Carcaça pintada na cor do carro, assentada no para-lama traseiro, com aro cromado em volta da lente.",
+   "infoEn": "Housing painted with the body, seated on the rear fender, with a chrome bezel around the lens.",
+   "faces": 2216,
+   "min": [
+    0.4878,
+    0.48018,
+    -1.83209
+   ],
+   "max": [
+    0.59563,
+    0.65402,
+    -1.68551
+   ],
+   "center": [
+    0.54172,
+    0.5671,
+    -1.7588
+   ],
+   "pivot": [
+    0.54172,
+    0.5671,
+    -1.7588
+   ],
+   "axis": null
+  },
+  {
+   "id": "taillight_housing_right",
+   "group": "trim",
+   "label": "Carcaça da lanterna direita",
+   "labelEn": "Right tail light housing",
+   "info": "Carcaça pintada na cor do carro, assentada no para-lama traseiro, com aro cromado em volta da lente.",
+   "infoEn": "Housing painted with the body, seated on the rear fender, with a chrome bezel around the lens.",
+   "faces": 2216,
+   "min": [
+    -0.59563,
+    0.48018,
+    -1.83209
+   ],
+   "max": [
+    -0.4878,
+    0.65402,
+    -1.68551
+   ],
+   "center": [
+    -0.54172,
+    0.5671,
+    -1.7588
+   ],
+   "pivot": [
+    -0.54172,
+    0.5671,
+    -1.7588
+   ],
+   "axis": null
+  },
+  {
+   "id": "plate_front",
+   "group": "trim",
+   "label": "Placa cenográfica dianteira",
+   "labelEn": "Front display plate",
+   "info": "Placa de enfeite, com o nome do projeto no lugar do número.",
+   "infoEn": "Display plate, with the project name instead of a registration number.",
+   "faces": 236,
+   "min": [
+    -0.195,
+    0.265,
+    1.9038
+   ],
+   "max": [
+    0.195,
+    0.395,
+    1.9064
+   ],
+   "center": [
+    0.0,
+    0.33,
+    1.9051
+   ],
+   "pivot": [
+    0.0,
+    0.33,
+    1.9051
+   ],
+   "axis": null
+  },
+  {
+   "id": "plate_rear",
+   "group": "trim",
+   "label": "Placa cenográfica traseira",
+   "labelEn": "Rear display plate",
+   "info": "Placa de enfeite, presa à tampa do motor sob a luz de placa.",
+   "infoEn": "Display plate, fixed to the engine lid under the plate lamp.",
+   "faces": 236,
+   "min": [
+    -0.195,
+    0.60407,
+    -1.89978
+   ],
+   "max": [
+    0.195,
+    0.71367,
+    -1.82734
+   ],
+   "center": [
+    0.0,
+    0.65887,
+    -1.86356
+   ],
+   "pivot": [
+    0.0,
+    0.65887,
+    -1.86356
+   ],
+   "axis": null
+  },
+  {
+   "id": "plate_bracket_front",
+   "group": "trim",
+   "label": "Suporte da placa dianteira",
+   "labelEn": "Front plate bracket",
+   "info": "Duas tiras de aço que penduram a placa por trás da lâmina do para-choque.",
+   "infoEn": "Two steel straps that hang the plate from behind the bumper blade.",
+   "faces": 248,
+   "min": [
+    -0.126,
+    0.291,
+    1.9005
+   ],
+   "max": [
+    0.126,
+    0.40207,
+    1.92894
+   ],
+   "center": [
+    0.0,
+    0.34653,
+    1.91472
+   ],
+   "pivot": [
+    0.0,
+    0.34653,
+    1.91472
+   ],
+   "axis": null
+  },
+  {
+   "id": "plate_light",
+   "group": "trim",
+   "label": "Luz da placa",
+   "labelEn": "Licence plate lamp",
+   "info": "Cápsula na cor do carro, sobre a placa traseira, com a lente virada para baixo.",
+   "infoEn": "Body-colour pod over the rear plate, with its lens facing down.",
+   "faces": 446,
+   "min": [
+    -0.098,
+    0.75384,
+    -1.83424
+   ],
+   "max": [
+    0.098,
+    0.79687,
+    -1.77249
+   ],
+   "center": [
+    0.0,
+    0.77535,
+    -1.80337
+   ],
+   "pivot": [
+    0.0,
+    0.77535,
+    -1.80337
+   ],
+   "axis": null
+  },
+  {
+   "id": "door_handle_left",
+   "group": "trim",
+   "label": "Maçaneta da porta esquerda",
+   "labelEn": "Left door handle",
+   "info": "Maçaneta fixa cromada: aperta-se o botão da ponta para soltar o trinco.",
+   "infoEn": "Fixed chrome handle: the button at its end is pressed to release the latch.",
+   "faces": 1884,
+   "min": [
+    0.69116,
+    0.85135,
+    -0.33921
+   ],
+   "max": [
+    0.73851,
+    0.8936,
+    -0.19117
+   ],
+   "center": [
+    0.71484,
+    0.87248,
+    -0.26519
+   ],
+   "pivot": [
+    0.71484,
+    0.87248,
+    -0.26519
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "door_handle_right",
+   "group": "trim",
+   "label": "Maçaneta da porta direita",
+   "labelEn": "Right door handle",
+   "info": "Maçaneta fixa cromada: aperta-se o botão da ponta para soltar o trinco.",
+   "infoEn": "Fixed chrome handle: the button at its end is pressed to release the latch.",
+   "faces": 1884,
+   "min": [
+    -0.73851,
+    0.85135,
+    -0.33921
+   ],
+   "max": [
+    -0.69116,
+    0.8936,
+    -0.19117
+   ],
+   "center": [
+    -0.71484,
+    0.87248,
+    -0.26519
+   ],
+   "pivot": [
+    -0.71484,
+    0.87248,
+    -0.26519
+   ],
+   "axis": null
+  },
+  {
+   "id": "hood_handle",
+   "group": "trim",
+   "label": "Puxador do capô",
+   "labelEn": "Hood handle",
+   "info": "Alça cromada em arco no bico do capô; o trinco é solto por um cabo dentro do carro.",
+   "infoEn": "Chrome bow handle on the nose of the hood; the latch is released by a cable inside the car.",
+   "faces": 1748,
+   "min": [
+    -0.0145,
+    0.54538,
+    1.70519
+   ],
+   "max": [
+    0.0145,
+    0.6621,
+    1.77713
+   ],
+   "center": [
+    0.0,
+    0.60374,
+    1.74116
+   ],
+   "pivot": [
+    0.0,
+    0.60374,
+    1.74116
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_lid_handle",
+   "group": "trim",
+   "label": "Maçaneta da tampa do motor",
+   "labelEn": "Engine lid handle",
+   "info": "Fechadura de botão com aba para os dedos, na base da tampa do motor.",
+   "infoEn": "Push-button lock with a finger lip, at the bottom of the engine lid.",
+   "faces": 694,
+   "min": [
+    -0.036,
+    0.49717,
+    -1.96705
+   ],
+   "max": [
+    0.036,
+    0.54794,
+    -1.92173
+   ],
+   "center": [
+    0.0,
+    0.52256,
+    -1.94439
+   ],
+   "pivot": [
+    0.0,
+    0.52256,
+    -1.94439
+   ],
+   "axis": null
+  },
+  {
+   "id": "wiper_left",
+   "group": "trim",
+   "label": "Limpador esquerdo",
+   "labelEn": "Left wiper",
+   "info": "Braço com mola e palheta de borracha; gira no eixo que atravessa o capô de ventilação.",
+   "infoEn": "Spring-loaded arm and rubber blade; it turns on the spindle that comes through the cowl.",
+   "faces": 1340,
+   "min": [
+    0.17412,
+    1.02756,
+    0.68096
+   ],
+   "max": [
+    0.45193,
+    1.09884,
+    0.74465
+   ],
+   "center": [
+    0.31302,
+    1.0632,
+    0.71281
+   ],
+   "pivot": [
+    0.1868,
+    1.03174,
+    0.71852
+   ],
+   "axis": [
+    0.0,
+    0.53536,
+    0.84462
+   ]
+  },
+  {
+   "id": "wiper_right",
+   "group": "trim",
+   "label": "Limpador direito",
+   "labelEn": "Right wiper",
+   "info": "Braço com mola e palheta de borracha; gira no eixo que atravessa o capô de ventilação.",
+   "infoEn": "Spring-loaded arm and rubber blade; it turns on the spindle that comes through the cowl.",
+   "faces": 1340,
+   "min": [
+    -0.19949,
+    1.02756,
+    0.68096
+   ],
+   "max": [
+    0.1032,
+    1.09852,
+    0.74436
+   ],
+   "center": [
+    -0.04815,
+    1.06304,
+    0.71266
+   ],
+   "pivot": [
+    -0.1868,
+    1.03174,
+    0.71852
+   ],
+   "axis": [
+    0.0,
+    0.53536,
+    0.84462
+   ]
+  },
+  {
+   "id": "door_mirror_left",
+   "group": "trim",
+   "label": "Retrovisor externo",
+   "labelEn": "Door mirror",
+   "info": "Espelho redondo cromado, num braço curto preso à porta do motorista, junto ao quebra-vento.",
+   "infoEn": "Round chrome mirror on a short arm fixed to the driver's door, by the vent window.",
+   "faces": 1808,
+   "min": [
+    0.53527,
+    0.9846,
+    0.52933
+   ],
+   "max": [
+    0.67445,
+    1.11388,
+    0.57483
+   ],
+   "center": [
+    0.60486,
+    1.04924,
+    0.55208
+   ],
+   "pivot": [
+    0.60486,
+    1.04924,
+    0.55208
+   ],
+   "axis": null,
+   "rig": "door_left"
+  },
+  {
+   "id": "antenna",
+   "group": "trim",
+   "label": "Antena",
+   "labelEn": "Aerial",
+   "info": "Antena telescópica do rádio, com pé de borracha preta no painel lateral dianteiro.",
+   "infoEn": "Telescopic radio aerial, with a black rubber foot on the front quarter panel.",
+   "faces": 584,
+   "min": [
+    0.48476,
+    0.95475,
+    0.5929
+   ],
+   "max": [
+    0.56201,
+    1.458,
+    0.70836
+   ],
+   "center": [
+    0.52339,
+    1.20637,
+    0.65063
+   ],
+   "pivot": [
+    0.52339,
+    1.20637,
+    0.65063
+   ],
+   "axis": null
+  },
+  {
+   "id": "horn_grille_left",
+   "group": "trim",
+   "label": "Grade da buzina esquerda",
+   "labelEn": "Left horn grille",
+   "info": "Grade oval cromada que cobre a abertura sob o farol; a buzina fica atrás da do lado esquerdo.",
+   "infoEn": "Oval chrome grille over the opening under the headlight; the horn sits behind the left-hand one.",
+   "faces": 2384,
+   "min": [
+    0.32039,
+    0.45425,
+    1.65879
+   ],
+   "max": [
+    0.41976,
+    0.52805,
+    1.70275
+   ],
+   "center": [
+    0.37007,
+    0.49115,
+    1.68077
+   ],
+   "pivot": [
+    0.37007,
+    0.49115,
+    1.68077
+   ],
+   "axis": null
+  },
+  {
+   "id": "horn_grille_right",
+   "group": "trim",
+   "label": "Grade da buzina direita",
+   "labelEn": "Right horn grille",
+   "info": "Grade oval cromada que cobre a abertura sob o farol; a buzina fica atrás da do lado esquerdo.",
+   "infoEn": "Oval chrome grille over the opening under the headlight; the horn sits behind the left-hand one.",
+   "faces": 2384,
+   "min": [
+    -0.41976,
+    0.45425,
+    1.65879
+   ],
+   "max": [
+    -0.32039,
+    0.52805,
+    1.70275
+   ],
+   "center": [
+    -0.37007,
+    0.49115,
+    1.68077
+   ],
+   "pivot": [
+    -0.37007,
+    0.49115,
+    1.68077
    ],
    "axis": null
   },
   {
    "id": "platform_chassis",
    "group": "chassis",
-   "label": "Plataforma (chassi)",
-   "descriptionKey": "Plataforma (chassi)",
-   "sourceObject": "tripo-h3.5",
-   "faces": 427220,
+   "label": "Plataforma (túnel e garfo)",
+   "labelEn": "Platform backbone (tunnel and fork)",
+   "info": "Espinha do carro: túnel central, cabeça do chassi na frente e garfo atrás, que abraça o câmbio. O tubo transversal guarda as barras de torção traseiras.",
+   "infoEn": "The car's backbone: central tunnel, frame head at the front and a fork at the rear that cradles the gearbox. The cross tube houses the rear torsion bars.",
+   "faces": 6580,
    "min": [
-    -0.58333,
-    0.12944,
-    -1.79584
+    -0.575,
+    0.15855,
+    -1.335
    ],
    "max": [
-    0.7114,
-    0.46069,
-    1.65873
+    0.575,
+    0.62679,
+    1.35
    ],
    "center": [
-    0.06404,
-    0.29506,
-    -0.06855
+    0.0,
+    0.39267,
+    0.0075
    ],
    "pivot": [
-    0.06404,
-    0.29506,
-    -0.10911
+    0.0,
+    0.39267,
+    0.0075
+   ],
+   "axis": null
+  },
+  {
+   "id": "floor_pan_left",
+   "group": "chassis",
+   "label": "Assoalho esquerdo",
+   "labelEn": "Left floor pan",
+   "info": "Metade do assoalho, estampada com nervuras para ficar rígida. A carroceria é aparafusada na borda.",
+   "infoEn": "Half of the floor, pressed with ribs for stiffness. The body is bolted along its rim.",
+   "faces": 5892,
+   "min": [
+    0.099,
+    0.172,
+    -0.748
+   ],
+   "max": [
+    0.7025,
+    0.2446,
+    0.925
+   ],
+   "center": [
+    0.40075,
+    0.2083,
+    0.0885
+   ],
+   "pivot": [
+    0.40075,
+    0.2083,
+    0.0885
+   ],
+   "axis": null
+  },
+  {
+   "id": "floor_pan_right",
+   "group": "chassis",
+   "label": "Assoalho direito",
+   "labelEn": "Right floor pan",
+   "info": "Metade do assoalho, estampada com nervuras. A bandeja da bateria fica atrás, sob o banco traseiro.",
+   "infoEn": "Half of the floor, pressed with ribs. The battery tray is at the back, under the rear seat.",
+   "faces": 5364,
+   "min": [
+    -0.7025,
+    0.172,
+    -0.748
+   ],
+   "max": [
+    -0.099,
+    0.2446,
+    0.925
+   ],
+   "center": [
+    -0.40075,
+    0.2083,
+    0.0885
+   ],
+   "pivot": [
+    -0.40075,
+    0.2083,
+    0.0885
+   ],
+   "axis": null
+  },
+  {
+   "id": "fuel_tank",
+   "group": "chassis",
+   "label": "Tanque de combustível",
+   "labelEn": "Fuel tank",
+   "info": "Fica no porta-malas dianteiro, sobre o eixo. Abastece-se com o capô aberto; a coluna de direção passa por baixo dele.",
+   "infoEn": "Sits in the front luggage compartment, above the axle. It is filled with the hood open; the steering column passes under it.",
+   "faces": 2828,
+   "min": [
+    -0.416,
+    0.55127,
+    0.937
+   ],
+   "max": [
+    0.416,
+    0.8225,
+    1.368
+   ],
+   "center": [
+    0.0,
+    0.68689,
+    1.1525
+   ],
+   "pivot": [
+    0.0,
+    0.68689,
+    1.1525
+   ],
+   "axis": null
+  },
+  {
+   "id": "battery",
+   "group": "chassis",
+   "label": "Bateria",
+   "labelEn": "Battery",
+   "info": "Fica sob o banco traseiro, do lado direito, presa por uma cinta à bandeja do assoalho.",
+   "infoEn": "Sits under the rear seat, on the right, strapped to the tray in the floor.",
+   "faces": 2420,
+   "min": [
+    -0.471,
+    0.216,
+    -0.678
+   ],
+   "max": [
+    -0.243,
+    0.413,
+    -0.47044
+   ],
+   "center": [
+    -0.357,
+    0.3145,
+    -0.57422
+   ],
+   "pivot": [
+    -0.357,
+    0.3145,
+    -0.57422
+   ],
+   "axis": null
+  },
+  {
+   "id": "front_axle_beam",
+   "group": "mechanical",
+   "label": "Eixo dianteiro (tubos das barras de torção)",
+   "labelEn": "Front axle beam (torsion-bar tubes)",
+   "info": "Dois tubos transversais guardam as barras de torção em feixe. As torres nas pontas seguram os amortecedores.",
+   "infoEn": "Two cross tubes house the laminated torsion bars. The towers at their ends hold the dampers.",
+   "faces": 5904,
+   "min": [
+    -0.569,
+    0.235,
+    1.258
+   ],
+   "max": [
+    0.569,
+    0.615,
+    1.395
+   ],
+   "center": [
+    0.0,
+    0.425,
+    1.3265
+   ],
+   "pivot": [
+    0.0,
+    0.425,
+    1.3265
+   ],
+   "axis": null
+  },
+  {
+   "id": "torsion_arms_left",
+   "group": "mechanical",
+   "label": "Braços arrastados esquerdos",
+   "labelEn": "Left trailing arms",
+   "info": "Os braços superior e inferior giram nas pontas dos tubos e torcem as barras de torção. O suporte entre eles leva o pino-mestre.",
+   "infoEn": "The upper and lower arms turn in the tube ends and twist the torsion bars. The link between them carries the king pin.",
+   "faces": 2612,
+   "min": [
+    0.4,
+    0.244,
+    1.17889
+   ],
+   "max": [
+    0.59909,
+    0.426,
+    1.381
+   ],
+   "center": [
+    0.49955,
+    0.335,
+    1.27994
+   ],
+   "pivot": [
+    0.47,
+    0.335,
+    1.35
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "steering_knuckle_left",
+   "group": "mechanical",
+   "label": "Manga de eixo esquerda",
+   "labelEn": "Left steering knuckle",
+   "info": "Gira no pino-mestre para esterçar a roda; a ponta de eixo leva os rolamentos do tambor. Inclinação do pino-mestre: 4°20′.",
+   "infoEn": "Swivels on the king pin to steer the wheel; the stub axle carries the drum bearings. King-pin inclination: 4°20′.",
+   "faces": 2012,
+   "min": [
+    0.53072,
+    0.26196,
+    1.0605
+   ],
+   "max": [
+    0.6765,
+    0.419,
+    1.247
+   ],
+   "center": [
+    0.60361,
+    0.34048,
+    1.15375
+   ],
+   "pivot": [
+    0.5775,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    -0.07551,
+    0.99654,
+    -0.0348
+   ],
+   "rig": "steering_knuckle_left"
+  },
+  {
+   "id": "torsion_arms_right",
+   "group": "mechanical",
+   "label": "Braços arrastados direitos",
+   "labelEn": "Right trailing arms",
+   "info": "Os braços superior e inferior giram nas pontas dos tubos e torcem as barras de torção. O suporte entre eles leva o pino-mestre.",
+   "infoEn": "The upper and lower arms turn in the tube ends and twist the torsion bars. The link between them carries the king pin.",
+   "faces": 2612,
+   "min": [
+    -0.59909,
+    0.244,
+    1.17889
+   ],
+   "max": [
+    -0.4,
+    0.426,
+    1.381
+   ],
+   "center": [
+    -0.49955,
+    0.335,
+    1.27994
+   ],
+   "pivot": [
+    -0.47,
+    0.335,
+    1.35
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "steering_knuckle_right",
+   "group": "mechanical",
+   "label": "Manga de eixo direita",
+   "labelEn": "Right steering knuckle",
+   "info": "Gira no pino-mestre para esterçar a roda; a ponta de eixo leva os rolamentos do tambor. Inclinação do pino-mestre: 4°20′.",
+   "infoEn": "Swivels on the king pin to steer the wheel; the stub axle carries the drum bearings. King-pin inclination: 4°20′.",
+   "faces": 2012,
+   "min": [
+    -0.6765,
+    0.26196,
+    1.0605
+   ],
+   "max": [
+    -0.53072,
+    0.419,
+    1.247
+   ],
+   "center": [
+    -0.60361,
+    0.34048,
+    1.15375
+   ],
+   "pivot": [
+    -0.5775,
+    0.3215,
+    1.2
+   ],
+   "axis": [
+    0.07551,
+    0.99654,
+    -0.0348
+   ],
+   "rig": "steering_knuckle_right"
+  },
+  {
+   "id": "front_shock_left",
+   "group": "mechanical",
+   "label": "Amortecedor dianteiro esquerdo",
+   "labelEn": "Left front damper",
+   "info": "Amortecedor telescópico entre a torre do eixo e o braço inferior.",
+   "infoEn": "Telescopic damper between the axle tower and the lower arm.",
+   "faces": 1116,
+   "min": [
+    0.52361,
+    0.24479,
+    1.26647
+   ],
+   "max": [
+    0.58256,
+    0.6452,
+    1.31513
+   ],
+   "center": [
+    0.55308,
+    0.44499,
+    1.2908
+   ],
+   "pivot": [
+    0.55308,
+    0.44499,
+    1.2908
+   ],
+   "axis": null
+  },
+  {
+   "id": "front_shock_right",
+   "group": "mechanical",
+   "label": "Amortecedor dianteiro direito",
+   "labelEn": "Right front damper",
+   "info": "Amortecedor telescópico entre a torre do eixo e o braço inferior.",
+   "infoEn": "Telescopic damper between the axle tower and the lower arm.",
+   "faces": 1116,
+   "min": [
+    -0.58256,
+    0.24479,
+    1.26647
+   ],
+   "max": [
+    -0.52361,
+    0.6452,
+    1.31513
+   ],
+   "center": [
+    -0.55308,
+    0.44499,
+    1.2908
+   ],
+   "pivot": [
+    -0.55308,
+    0.44499,
+    1.2908
+   ],
+   "axis": null
+  },
+  {
+   "id": "stabilizer_bar",
+   "group": "mechanical",
+   "label": "Barra estabilizadora",
+   "labelEn": "Anti-roll bar",
+   "info": "Liga os dois braços inferiores e reduz a inclinação da carroceria nas curvas.",
+   "infoEn": "Links the two lower arms and reduces body roll in corners.",
+   "faces": 920,
+   "min": [
+    -0.529,
+    0.2265,
+    1.255
+   ],
+   "max": [
+    0.529,
+    0.2555,
+    1.4112
+   ],
+   "center": [
+    0.0,
+    0.241,
+    1.3331
+   ],
+   "pivot": [
+    0.0,
+    0.241,
+    1.3331
+   ],
+   "axis": null
+  },
+  {
+   "id": "steering_box",
+   "group": "mechanical",
+   "label": "Caixa de direção",
+   "labelEn": "Steering box",
+   "info": "Sem-fim e rolete: transforma o giro da coluna no vaivém do braço pitman. Relação total de 14,34:1.",
+   "infoEn": "Worm and roller: turns the column's rotation into the swing of the drop arm. Overall ratio 14.34:1.",
+   "faces": 1800,
+   "min": [
+    0.1993,
+    0.364,
+    1.17873
+   ],
+   "max": [
+    0.309,
+    0.539,
+    1.41666
+   ],
+   "center": [
+    0.25415,
+    0.4515,
+    1.2977
+   ],
+   "pivot": [
+    0.25415,
+    0.4515,
+    1.2977
+   ],
+   "axis": null
+  },
+  {
+   "id": "tie_rod_left",
+   "group": "mechanical",
+   "label": "Barra de direção esquerda (curta)",
+   "labelEn": "Left tie rod (short)",
+   "info": "Leva o movimento do braço pitman à manga de eixo. O comprimento da barra ajusta a convergência.",
+   "infoEn": "Carries the drop arm's movement to the knuckle. The rod's length sets the toe-in.",
+   "faces": 1336,
+   "min": [
+    0.2414,
+    0.392,
+    1.059
+   ],
+   "max": [
+    0.5606,
+    0.44875,
+    1.224
+   ],
+   "center": [
+    0.401,
+    0.42037,
+    1.1415
+   ],
+   "pivot": [
+    0.401,
+    0.42037,
+    1.1415
+   ],
+   "axis": null
+  },
+  {
+   "id": "tie_rod_right",
+   "group": "mechanical",
+   "label": "Barra de direção direita (longa)",
+   "labelEn": "Right tie rod (long)",
+   "info": "Atravessa o carro por trás do eixo e esterça a roda direita junto com a esquerda.",
+   "infoEn": "Crosses the car behind the axle beam and steers the right wheel together with the left one.",
+   "faces": 1336,
+   "min": [
+    -0.5606,
+    0.392,
+    1.059
+   ],
+   "max": [
+    0.2386,
+    0.44875,
+    1.224
+   ],
+   "center": [
+    -0.161,
+    0.42037,
+    1.1415
+   ],
+   "pivot": [
+    -0.161,
+    0.42037,
+    1.1415
+   ],
+   "axis": null
+  },
+  {
+   "id": "steering_damper",
+   "group": "mechanical",
+   "label": "Amortecedor de direção",
+   "labelEn": "Steering damper",
+   "info": "Amortecedor horizontal que filtra os trancos da roda antes de chegarem ao volante.",
+   "infoEn": "Horizontal damper that absorbs wheel kicks before they reach the steering wheel.",
+   "faces": 740,
+   "min": [
+    -0.34795,
+    0.426,
+    1.17042
+   ],
+   "max": [
+    0.03632,
+    0.472,
+    1.31995
+   ],
+   "center": [
+    -0.15582,
+    0.449,
+    1.24519
+   ],
+   "pivot": [
+    -0.15582,
+    0.449,
+    1.24519
+   ],
+   "axis": null
+  },
+  {
+   "id": "steering_shaft_lower",
+   "group": "mechanical",
+   "label": "Eixo inferior da coluna de direção",
+   "labelEn": "Lower steering shaft",
+   "info": "Liga a coluna à caixa de direção. A junta de borracha isola a vibração que vem das rodas.",
+   "infoEn": "Joins the column to the steering box. The rubber coupling isolates the vibration coming from the wheels.",
+   "faces": 1240,
+   "min": [
+    0.238,
+    0.47524,
+    0.92479
+   ],
+   "max": [
+    0.312,
+    0.65934,
+    1.30368
+   ],
+   "center": [
+    0.275,
+    0.56729,
+    1.11424
+   ],
+   "pivot": [
+    0.275,
+    0.484,
+    1.3
+   ],
+   "axis": [
+    0.0,
+    0.3879,
+    -0.9217
+   ]
+  },
+  {
+   "id": "brake_master_cylinder",
+   "group": "mechanical",
+   "label": "Cilindro-mestre de freio",
+   "labelEn": "Brake master cylinder",
+   "info": "Transforma a força do pedal em pressão hidráulica para os quatro tambores.",
+   "infoEn": "Turns pedal force into hydraulic pressure for the four drums.",
+   "faces": 1160,
+   "min": [
+    0.083,
+    0.269,
+    0.95
+   ],
+   "max": [
+    0.21858,
+    0.375,
+    1.304
+   ],
+   "center": [
+    0.15079,
+    0.322,
+    1.127
+   ],
+   "pivot": [
+    0.15079,
+    0.322,
+    1.127
+   ],
+   "axis": null
+  },
+  {
+   "id": "transaxle",
+   "group": "mechanical",
+   "label": "Câmbio e diferencial (transeixo)",
+   "labelEn": "Gearbox and differential (transaxle)",
+   "info": "Quatro marchas e o diferencial numa só carcaça, presa ao garfo do chassi. O motor é aparafusado na caixa seca.",
+   "infoEn": "Four gears and the differential in one housing, held by the frame fork. The engine bolts to the bell housing.",
+   "faces": 7852,
+   "min": [
+    -0.1745,
+    0.172,
+    -1.365
+   ],
+   "max": [
+    0.178,
+    0.54268,
+    -0.791
+   ],
+   "center": [
+    0.00175,
+    0.35734,
+    -1.078
+   ],
+   "pivot": [
+    0.00175,
+    0.35734,
+    -1.078
+   ],
+   "axis": null
+  },
+  {
+   "id": "axle_tube_left",
+   "group": "mechanical",
+   "label": "Trombeta do semieixo esquerdo",
+   "labelEn": "Left swing-axle tube",
+   "info": "O semieixo oscilante gira dentro da trombeta, que balança junto ao diferencial. A coifa de borracha veda a articulação.",
+   "infoEn": "The swing-axle shaft turns inside the tube, which pivots at the differential. A rubber boot seals the joint.",
+   "faces": 2496,
+   "min": [
+    0.09,
+    0.2495,
+    -1.272
+   ],
+   "max": [
+    0.668,
+    0.3935,
+    -1.128
+   ],
+   "center": [
+    0.379,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    0.125,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "id": "spring_plate_left",
+   "group": "mechanical",
+   "label": "Facão esquerdo (barra de torção traseira)",
+   "labelEn": "Left spring plate (rear torsion bar)",
+   "info": "Chapa de aço-mola que liga a barra de torção à trombeta. Com a roda descarregada, fica a 17°30′.",
+   "infoEn": "Spring-steel plate that joins the torsion bar to the axle tube. With the wheel unladen it sits at 17°30′.",
+   "faces": 936,
+   "min": [
+    0.533,
+    0.2755,
+    -1.246
+   ],
+   "max": [
+    0.56,
+    0.39,
+    -0.76
+   ],
+   "center": [
+    0.5465,
+    0.33275,
+    -1.003
+   ],
+   "pivot": [
+    0.544,
+    0.35,
+    -0.8
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "rear_shock_left",
+   "group": "mechanical",
+   "label": "Amortecedor traseiro esquerdo",
+   "labelEn": "Left rear damper",
+   "info": "Amortecedor telescópico entre o braço do chassi e a ponta da trombeta.",
+   "infoEn": "Telescopic damper between the frame bracket and the outer end of the axle tube.",
+   "faces": 1120,
+   "min": [
+    0.47974,
+    0.27354,
+    -1.26927
+   ],
+   "max": [
+    0.52626,
+    0.62146,
+    -1.2086
+   ],
+   "center": [
+    0.503,
+    0.4475,
+    -1.23893
+   ],
+   "pivot": [
+    0.503,
+    0.4475,
+    -1.23893
+   ],
+   "axis": null
+  },
+  {
+   "id": "axle_tube_right",
+   "group": "mechanical",
+   "label": "Trombeta do semieixo direito",
+   "labelEn": "Right swing-axle tube",
+   "info": "O semieixo oscilante gira dentro da trombeta, que balança junto ao diferencial. A coifa de borracha veda a articulação.",
+   "infoEn": "The swing-axle shaft turns inside the tube, which pivots at the differential. A rubber boot seals the joint.",
+   "faces": 2496,
+   "min": [
+    -0.668,
+    0.2495,
+    -1.272
+   ],
+   "max": [
+    -0.09,
+    0.3935,
+    -1.128
+   ],
+   "center": [
+    -0.379,
+    0.3215,
+    -1.2
+   ],
+   "pivot": [
+    -0.125,
+    0.3215,
+    -1.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "id": "spring_plate_right",
+   "group": "mechanical",
+   "label": "Facão direito (barra de torção traseira)",
+   "labelEn": "Right spring plate (rear torsion bar)",
+   "info": "Chapa de aço-mola que liga a barra de torção à trombeta. Com a roda descarregada, fica a 17°30′.",
+   "infoEn": "Spring-steel plate that joins the torsion bar to the axle tube. With the wheel unladen it sits at 17°30′.",
+   "faces": 936,
+   "min": [
+    -0.56,
+    0.2755,
+    -1.246
+   ],
+   "max": [
+    -0.533,
+    0.39,
+    -0.76
+   ],
+   "center": [
+    -0.5465,
+    0.33275,
+    -1.003
+   ],
+   "pivot": [
+    -0.544,
+    0.35,
+    -0.8
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "rear_shock_right",
+   "group": "mechanical",
+   "label": "Amortecedor traseiro direito",
+   "labelEn": "Right rear damper",
+   "info": "Amortecedor telescópico entre o braço do chassi e a ponta da trombeta.",
+   "infoEn": "Telescopic damper between the frame bracket and the outer end of the axle tube.",
+   "faces": 1120,
+   "min": [
+    -0.52626,
+    0.27354,
+    -1.26927
+   ],
+   "max": [
+    -0.47974,
+    0.62146,
+    -1.2086
+   ],
+   "center": [
+    -0.503,
+    0.4475,
+    -1.23893
+   ],
+   "pivot": [
+    -0.503,
+    0.4475,
+    -1.23893
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_crankcase",
+   "group": "engine",
+   "label": "Carcaça do motor",
+   "labelEn": "Crankcase",
+   "info": "Carcaça de liga leve em duas metades; abriga o virabrequim e o comando e guarda o óleo.",
+   "infoEn": "Two-piece light-alloy case; it houses the crankshaft and camshaft and holds the oil.",
+   "faces": 7344,
+   "min": [
+    -0.152,
+    0.1875,
+    -1.7295
+   ],
+   "max": [
+    0.152,
+    0.54873,
+    -1.365
+   ],
+   "center": [
+    0.0,
+    0.36812,
+    -1.54725
+   ],
+   "pivot": [
+    0.0,
+    0.36812,
+    -1.54725
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_oil_strainer_cover",
+   "group": "engine",
+   "label": "Tampa da peneira de óleo",
+   "labelEn": "Oil strainer cover",
+   "info": "Tampa da peneira de óleo no fundo do cárter, com o bujão de dreno no centro.",
+   "infoEn": "Oil strainer cover under the sump, with the drain plug in its centre.",
+   "faces": 936,
+   "min": [
+    -0.062,
+    0.1851,
+    -1.642
+   ],
+   "max": [
+    0.062,
+    0.1918,
+    -1.518
+   ],
+   "center": [
+    0.0,
+    0.18845,
+    -1.58
+   ],
+   "pivot": [
+    0.0,
+    0.18845,
+    -1.58
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_flywheel",
+   "group": "engine",
+   "label": "Volante do motor com embreagem",
+   "labelEn": "Flywheel and clutch",
+   "info": "Volante com a embreagem; a cremalheira na borda recebe o motor de arranque.",
+   "infoEn": "Flywheel with the clutch; the ring gear on its rim meshes with the starter.",
+   "faces": 3952,
+   "min": [
+    -0.1345,
+    0.20551,
+    -1.3942
+   ],
+   "max": [
+    0.13449,
+    0.4745,
+    -1.3675
+   ],
+   "center": [
+    -0.0,
+    0.34001,
+    -1.38085
+   ],
+   "pivot": [
+    -0.0,
+    0.34001,
+    -1.38085
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_cylinders_left",
+   "group": "engine",
+   "label": "Cilindros do lado esquerdo",
+   "labelEn": "Left cylinders",
+   "info": "Dois cilindros de ferro fundido com aletas; o ar da ventoinha passa entre elas e leva o calor.",
+   "infoEn": "Two finned cast-iron cylinders; air from the fan flows between the fins and carries the heat away.",
+   "faces": 2112,
+   "min": [
+    0.1122,
+    0.284,
+    -1.668
+   ],
+   "max": [
+    0.2028,
+    0.407,
+    -1.448
+   ],
+   "center": [
+    0.1575,
+    0.3455,
+    -1.558
+   ],
+   "pivot": [
+    0.1575,
+    0.3455,
+    -1.558
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_head_left",
+   "group": "engine",
+   "label": "Cabeçote esquerdo",
+   "labelEn": "Left cylinder head",
+   "info": "Cabeçote de liga leve para dois cilindros, com as válvulas, as velas e as saídas de escape.",
+   "infoEn": "Light-alloy head for two cylinders, with the valves, the spark plugs and the exhaust ports.",
+   "faces": 2032,
+   "min": [
+    0.201,
+    0.26,
+    -1.6825
+   ],
+   "max": [
+    0.3055,
+    0.43146,
+    -1.4335
+   ],
+   "center": [
+    0.25325,
+    0.34573,
+    -1.558
+   ],
+   "pivot": [
+    0.25325,
+    0.34573,
+    -1.558
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_valve_cover_left",
+   "group": "engine",
+   "label": "Tampa de válvulas esquerda",
+   "labelEn": "Left valve cover",
+   "info": "Tampa de aço presa por um grampo de arame; cobre os balancins das válvulas.",
+   "infoEn": "Steel cover held by a wire bail; it covers the valve rockers.",
+   "faces": 1048,
+   "min": [
+    0.29906,
+    0.2492,
+    -1.684
+   ],
+   "max": [
+    0.3605,
+    0.4108,
+    -1.432
+   ],
+   "center": [
+    0.32978,
+    0.33,
+    -1.558
+   ],
+   "pivot": [
+    0.32978,
+    0.33,
+    -1.558
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_pushrod_tubes_left",
+   "group": "engine",
+   "label": "Tubos das varetas do lado esquerdo",
+   "labelEn": "Left pushrod tubes",
+   "info": "Tubos que protegem as varetas das válvulas e devolvem o óleo do cabeçote à carcaça.",
+   "infoEn": "Tubes that shield the valve pushrods and return oil from the head to the case.",
+   "faces": 1120,
+   "min": [
+    0.1082,
+    0.26287,
+    -1.6436
+   ],
+   "max": [
+    0.2613,
+    0.28113,
+    -1.4724
+   ],
+   "center": [
+    0.18475,
+    0.272,
+    -1.558
+   ],
+   "pivot": [
+    0.18475,
+    0.272,
+    -1.558
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_tin_left",
+   "group": "engine",
+   "label": "Chapa de arrefecimento esquerda",
+   "labelEn": "Left cylinder cover plate",
+   "info": "Chapa que cobre os cilindros e obriga o ar da ventoinha a passar pelas aletas.",
+   "infoEn": "Cover plate over the cylinders that forces the fan air through the fins.",
+   "faces": 256,
+   "min": [
+    0.10415,
+    0.4128,
+    -1.687
+   ],
+   "max": [
+    0.39912,
+    0.4282,
+    -1.411
+   ],
+   "center": [
+    0.25164,
+    0.4205,
+    -1.549
+   ],
+   "pivot": [
+    0.25164,
+    0.4205,
+    -1.549
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_heat_exchanger_left",
+   "group": "engine",
+   "label": "Trocador de calor esquerdo",
+   "labelEn": "Left heat exchanger",
+   "info": "Trocador de calor: o ar passa em volta do tubo de escape quente e aquece a cabine.",
+   "infoEn": "Heat exchanger: air flows around the hot exhaust pipe and warms the cabin.",
+   "faces": 2264,
+   "min": [
+    0.12216,
+    0.185,
+    -1.749
+   ],
+   "max": [
+    0.259,
+    0.357,
+    -1.4325
+   ],
+   "center": [
+    0.19058,
+    0.271,
+    -1.59075
+   ],
+   "pivot": [
+    0.19058,
+    0.271,
+    -1.59075
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_heater_hose_left",
+   "group": "engine",
+   "label": "Mangueira de ar quente esquerda",
+   "labelEn": "Left heater hose",
+   "info": "Mangueira que leva ar limpo da coifa da ventoinha ao trocador de calor.",
+   "infoEn": "Hose that takes fresh air from the fan housing to the heat exchanger.",
+   "faces": 1396,
+   "min": [
+    0.16194,
+    0.36657,
+    -1.73477
+   ],
+   "max": [
+    0.24385,
+    0.52503,
+    -1.53007
+   ],
+   "center": [
+    0.2029,
+    0.4458,
+    -1.63242
+   ],
+   "pivot": [
+    0.2029,
+    0.4458,
+    -1.63242
+   ],
+   "axis": null
+  },
+  {
+   "id": "exhaust_tailpipe_left",
+   "group": "engine",
+   "label": "Ponteira de escape esquerda",
+   "labelEn": "Left tailpipe",
+   "info": "Ponteira cromada do escapamento, presa por abraçadeira na saída do silencioso.",
+   "infoEn": "Chrome exhaust tailpipe, clamped onto the muffler outlet.",
+   "faces": 616,
+   "min": [
+    0.1665,
+    0.1975,
+    -2.03
+   ],
+   "max": [
+    0.2135,
+    0.2485,
+    -1.902
+   ],
+   "center": [
+    0.19,
+    0.223,
+    -1.966
+   ],
+   "pivot": [
+    0.19,
+    0.223,
+    -1.966
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_cylinders_right",
+   "group": "engine",
+   "label": "Cilindros do lado direito",
+   "labelEn": "Right cylinders",
+   "info": "Dois cilindros de ferro fundido com aletas; o ar da ventoinha passa entre elas e leva o calor.",
+   "infoEn": "Two finned cast-iron cylinders; air from the fan flows between the fins and carries the heat away.",
+   "faces": 2112,
+   "min": [
+    -0.2028,
+    0.284,
+    -1.644
+   ],
+   "max": [
+    -0.1122,
+    0.407,
+    -1.424
+   ],
+   "center": [
+    -0.1575,
+    0.3455,
+    -1.534
+   ],
+   "pivot": [
+    -0.1575,
+    0.3455,
+    -1.534
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_head_right",
+   "group": "engine",
+   "label": "Cabeçote direito",
+   "labelEn": "Right cylinder head",
+   "info": "Cabeçote de liga leve para dois cilindros, com as válvulas, as velas e as saídas de escape.",
+   "infoEn": "Light-alloy head for two cylinders, with the valves, the spark plugs and the exhaust ports.",
+   "faces": 2032,
+   "min": [
+    -0.3055,
+    0.26,
+    -1.6585
+   ],
+   "max": [
+    -0.201,
+    0.43146,
+    -1.4095
+   ],
+   "center": [
+    -0.25325,
+    0.34573,
+    -1.534
+   ],
+   "pivot": [
+    -0.25325,
+    0.34573,
+    -1.534
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_valve_cover_right",
+   "group": "engine",
+   "label": "Tampa de válvulas direita",
+   "labelEn": "Right valve cover",
+   "info": "Tampa de aço presa por um grampo de arame; cobre os balancins das válvulas.",
+   "infoEn": "Steel cover held by a wire bail; it covers the valve rockers.",
+   "faces": 1048,
+   "min": [
+    -0.3605,
+    0.2492,
+    -1.66
+   ],
+   "max": [
+    -0.29906,
+    0.4108,
+    -1.408
+   ],
+   "center": [
+    -0.32978,
+    0.33,
+    -1.534
+   ],
+   "pivot": [
+    -0.32978,
+    0.33,
+    -1.534
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_pushrod_tubes_right",
+   "group": "engine",
+   "label": "Tubos das varetas do lado direito",
+   "labelEn": "Right pushrod tubes",
+   "info": "Tubos que protegem as varetas das válvulas e devolvem o óleo do cabeçote à carcaça.",
+   "infoEn": "Tubes that shield the valve pushrods and return oil from the head to the case.",
+   "faces": 1120,
+   "min": [
+    -0.2613,
+    0.26287,
+    -1.6196
+   ],
+   "max": [
+    -0.1082,
+    0.28113,
+    -1.4484
+   ],
+   "center": [
+    -0.18475,
+    0.272,
+    -1.534
+   ],
+   "pivot": [
+    -0.18475,
+    0.272,
+    -1.534
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_tin_right",
+   "group": "engine",
+   "label": "Chapa de arrefecimento direita",
+   "labelEn": "Right cylinder cover plate",
+   "info": "Chapa que cobre os cilindros e obriga o ar da ventoinha a passar pelas aletas.",
+   "infoEn": "Cover plate over the cylinders that forces the fan air through the fins.",
+   "faces": 256,
+   "min": [
+    -0.39912,
+    0.4128,
+    -1.687
+   ],
+   "max": [
+    -0.10415,
+    0.4282,
+    -1.411
+   ],
+   "center": [
+    -0.25164,
+    0.4205,
+    -1.549
+   ],
+   "pivot": [
+    -0.25164,
+    0.4205,
+    -1.549
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_heat_exchanger_right",
+   "group": "engine",
+   "label": "Trocador de calor direito",
+   "labelEn": "Right heat exchanger",
+   "info": "Trocador de calor: o ar passa em volta do tubo de escape quente e aquece a cabine.",
+   "infoEn": "Heat exchanger: air flows around the hot exhaust pipe and warms the cabin.",
+   "faces": 2264,
+   "min": [
+    -0.259,
+    0.185,
+    -1.749
+   ],
+   "max": [
+    -0.12216,
+    0.357,
+    -1.4085
+   ],
+   "center": [
+    -0.19058,
+    0.271,
+    -1.57875
+   ],
+   "pivot": [
+    -0.19058,
+    0.271,
+    -1.57875
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_heater_hose_right",
+   "group": "engine",
+   "label": "Mangueira de ar quente direita",
+   "labelEn": "Right heater hose",
+   "info": "Mangueira que leva ar limpo da coifa da ventoinha ao trocador de calor.",
+   "infoEn": "Hose that takes fresh air from the fan housing to the heat exchanger.",
+   "faces": 1396,
+   "min": [
+    -0.24385,
+    0.36657,
+    -1.73477
+   ],
+   "max": [
+    -0.16194,
+    0.52503,
+    -1.53007
+   ],
+   "center": [
+    -0.2029,
+    0.4458,
+    -1.63242
+   ],
+   "pivot": [
+    -0.2029,
+    0.4458,
+    -1.63242
+   ],
+   "axis": null
+  },
+  {
+   "id": "exhaust_tailpipe_right",
+   "group": "engine",
+   "label": "Ponteira de escape direita",
+   "labelEn": "Right tailpipe",
+   "info": "Ponteira cromada do escapamento, presa por abraçadeira na saída do silencioso.",
+   "infoEn": "Chrome exhaust tailpipe, clamped onto the muffler outlet.",
+   "faces": 616,
+   "min": [
+    -0.2135,
+    0.1975,
+    -2.03
+   ],
+   "max": [
+    -0.1665,
+    0.2485,
+    -1.902
+   ],
+   "center": [
+    -0.19,
+    0.223,
+    -1.966
+   ],
+   "pivot": [
+    -0.19,
+    0.223,
+    -1.966
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_fan_shroud",
+   "group": "engine",
+   "label": "Coifa da ventoinha",
+   "labelEn": "Fan housing",
+   "info": "Coifa de chapa que conduz o ar da ventoinha para os cilindros e os cabeçotes.",
+   "infoEn": "Sheet-metal housing that ducts the fan's air down to the cylinders and heads.",
+   "faces": 4024,
+   "min": [
+    -0.2702,
+    0.4278,
+    -1.53
+   ],
+   "max": [
+    0.2702,
+    0.6972,
+    -1.4213
+   ],
+   "center": [
+    0.0,
+    0.5625,
+    -1.47565
+   ],
+   "pivot": [
+    0.0,
+    0.5625,
+    -1.47565
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_fan",
+   "group": "engine",
+   "label": "Ventoinha de arrefecimento",
+   "labelEn": "Cooling fan",
+   "info": "Ventoinha radial na ponta do eixo do dínamo; gira 1,8 vez a cada volta do virabrequim.",
+   "infoEn": "Radial fan on the end of the generator shaft; it turns 1.8 times per crankshaft turn.",
+   "faces": 1168,
+   "min": [
+    -0.173,
+    0.4752,
+    -1.469
+   ],
+   "max": [
+    0.023,
+    0.6712,
+    -1.438
+   ],
+   "center": [
+    -0.075,
+    0.5732,
+    -1.4535
+   ],
+   "pivot": [
+    -0.075,
+    0.5732,
+    -1.454
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "id": "engine_oil_cooler",
+   "group": "engine",
+   "label": "Radiador de óleo",
+   "labelEn": "Oil cooler",
+   "info": "Radiador de óleo em pé dentro da coifa, resfriado pelo mesmo ar da ventoinha.",
+   "infoEn": "Upright oil cooler inside the fan housing, cooled by the same fan air.",
+   "faces": 588,
+   "min": [
+    0.07,
+    0.444,
+    -1.4975
+   ],
+   "max": [
+    0.133,
+    0.634,
+    -1.4395
+   ],
+   "center": [
+    0.1015,
+    0.539,
+    -1.4685
+   ],
+   "pivot": [
+    0.1015,
+    0.539,
+    -1.4685
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_tin_rear",
+   "group": "engine",
+   "label": "Chapa traseira do motor",
+   "labelEn": "Rear engine cover plate",
+   "info": "Chapa traseira; mantém o calor do escapamento fora do ar limpo do compartimento do motor.",
+   "infoEn": "Rear cover plate; it keeps the exhaust heat out of the engine bay's clean air.",
+   "faces": 1312,
+   "min": [
+    -0.39817,
+    0.232,
+    -1.87
+   ],
+   "max": [
+    0.39817,
+    0.406,
+    -1.689
+   ],
+   "center": [
+    0.0,
+    0.319,
+    -1.7795
+   ],
+   "pivot": [
+    0.0,
+    0.319,
+    -1.7795
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_tin_front",
+   "group": "engine",
+   "label": "Chapa dianteira do motor",
+   "labelEn": "Front engine cover plate",
+   "info": "Chapa dianteira; fecha o compartimento do motor do lado do câmbio.",
+   "infoEn": "Front cover plate; it closes the engine bay on the gearbox side.",
+   "faces": 88,
+   "min": [
+    -0.398,
+    0.412,
+    -1.4042
+   ],
+   "max": [
+    0.398,
+    0.4662,
+    -1.391
+   ],
+   "center": [
+    0.0,
+    0.4391,
+    -1.3976
+   ],
+   "pivot": [
+    0.0,
+    0.4391,
+    -1.3976
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_generator",
+   "group": "engine",
+   "label": "Dínamo",
+   "labelEn": "Generator",
+   "info": "Dínamo de 6 volts com o regulador de tensão em cima; o mesmo eixo move a ventoinha.",
+   "infoEn": "6-volt generator with the voltage regulator on top; the same shaft drives the fan.",
+   "faces": 1924,
+   "min": [
+    -0.12279,
+    0.5274,
+    -1.7348
+   ],
+   "max": [
+    -0.02721,
+    0.6612,
+    -1.4692
+   ],
+   "center": [
+    -0.075,
+    0.5943,
+    -1.602
+   ],
+   "pivot": [
+    -0.075,
+    0.5943,
+    -1.602
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_generator_pulley",
+   "group": "engine",
+   "label": "Polia do dínamo",
+   "labelEn": "Generator pulley",
+   "info": "Polia bipartida; calços entre as duas metades ajustam a tensão da correia.",
+   "infoEn": "Split pulley; shims between its two halves set the belt tension.",
+   "faces": 1560,
+   "min": [
+    -0.1375,
+    0.5107,
+    -1.769
+   ],
+   "max": [
+    -0.0125,
+    0.6357,
+    -1.735
+   ],
+   "center": [
+    -0.075,
+    0.5732,
+    -1.752
+   ],
+   "pivot": [
+    -0.075,
+    0.5732,
+    -1.747
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "id": "engine_crank_pulley",
+   "group": "engine",
+   "label": "Polia do virabrequim",
+   "labelEn": "Crankshaft pulley",
+   "info": "Polia do virabrequim; move a correia e traz a marca de ponto da ignição.",
+   "infoEn": "Crankshaft pulley; it drives the belt and carries the ignition timing mark.",
+   "faces": 2084,
+   "min": [
+    -0.0895,
+    0.2505,
+    -1.769
+   ],
+   "max": [
+    0.0895,
+    0.4303,
+    -1.733
+   ],
+   "center": [
+    0.0,
+    0.3404,
+    -1.751
+   ],
+   "pivot": [
+    0.0,
+    0.34,
+    -1.747
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "id": "engine_fan_belt",
+   "group": "engine",
+   "label": "Correia",
+   "labelEn": "Fan belt",
+   "info": "Correia em V que leva o giro do virabrequim ao dínamo e à ventoinha.",
+   "infoEn": "V-belt that carries the crankshaft's rotation to the generator and the fan.",
+   "faces": 1536,
+   "min": [
+    -0.1255,
+    0.25234,
+    -1.75136
+   ],
+   "max": [
+    0.08769,
+    0.6236,
+    -1.74264
+   ],
+   "center": [
+    -0.01891,
+    0.43797,
+    -1.747
+   ],
+   "pivot": [
+    -0.01891,
+    0.43797,
+    -1.747
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_intake_manifold",
+   "group": "engine",
+   "label": "Coletor de admissão",
+   "labelEn": "Intake manifold",
+   "info": "Coletor em T que leva a mistura do carburador aos dois cabeçotes.",
+   "infoEn": "T-shaped manifold that carries the mixture from the carburettor to both heads.",
+   "faces": 2620,
+   "min": [
+    -0.268,
+    0.4292,
+    -1.587
+   ],
+   "max": [
+    0.268,
+    0.5498,
+    -1.514
+   ],
+   "center": [
+    0.0,
+    0.4895,
+    -1.5505
+   ],
+   "pivot": [
+    0.0,
+    0.4895,
+    -1.5505
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_carburetor",
+   "group": "engine",
+   "label": "Carburador Solex 28 PICT",
+   "labelEn": "Solex 28 PICT carburettor",
+   "info": "Carburador de corpo simples e fluxo descendente; mistura o ar com a gasolina.",
+   "infoEn": "Single-barrel downdraught carburettor; it mixes the air with the petrol.",
+   "faces": 2616,
+   "min": [
+    -0.015,
+    0.55,
+    -1.61
+   ],
+   "max": [
+    0.079,
+    0.67,
+    -1.529
+   ],
+   "center": [
+    0.032,
+    0.61,
+    -1.5695
+   ],
+   "pivot": [
+    0.032,
+    0.61,
+    -1.5695
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_air_cleaner",
+   "group": "engine",
+   "label": "Filtro de ar em banho de óleo",
+   "labelEn": "Oil-bath air cleaner",
+   "info": "Filtro em banho de óleo: o ar passa por uma malha molhada de óleo, que segura a poeira.",
+   "infoEn": "Oil-bath cleaner: the air passes through an oil-wetted mesh that traps the dust.",
+   "faces": 1796,
+   "min": [
+    -0.0552,
+    0.6575,
+    -1.68699
+   ],
+   "max": [
+    0.0992,
+    0.76,
+    -1.4878
+   ],
+   "center": [
+    0.022,
+    0.70875,
+    -1.58739
+   ],
+   "pivot": [
+    0.022,
+    0.70875,
+    -1.58739
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_distributor",
+   "group": "engine",
+   "label": "Distribuidor",
+   "labelEn": "Distributor",
+   "info": "Distribuidor; manda a alta tensão da bobina para a vela de cada cilindro na hora certa.",
+   "infoEn": "Distributor; it sends the coil's high voltage to each cylinder's spark plug at the right moment.",
+   "faces": 1740,
+   "min": [
+    0.06446,
+    0.44236,
+    -1.71817
+   ],
+   "max": [
+    0.16175,
+    0.57984,
+    -1.64065
+   ],
+   "center": [
+    0.11311,
+    0.5111,
+    -1.67941
+   ],
+   "pivot": [
+    0.11311,
+    0.5111,
+    -1.67941
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_ignition_coil",
+   "group": "engine",
+   "label": "Bobina de ignição",
+   "labelEn": "Ignition coil",
+   "info": "Bobina; transforma a baixa tensão da bateria na alta tensão da faísca.",
+   "infoEn": "Coil; it turns the battery's low voltage into the high voltage for the spark.",
+   "faces": 1252,
+   "min": [
+    0.08675,
+    0.50544,
+    -1.5698
+   ],
+   "max": [
+    0.19839,
+    0.61361,
+    -1.5122
+   ],
+   "center": [
+    0.14257,
+    0.55953,
+    -1.541
+   ],
+   "pivot": [
+    0.14257,
+    0.55953,
+    -1.541
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_ignition_leads",
+   "group": "engine",
+   "label": "Cabos de vela",
+   "labelEn": "Ignition leads",
+   "info": "Cabos de vela e o cabo da bobina, com os terminais das quatro velas.",
+   "infoEn": "Spark-plug leads and the coil lead, with the four plug connectors.",
+   "faces": 5856,
+   "min": [
+    -0.31366,
+    0.41008,
+    -1.70598
+   ],
+   "max": [
+    0.31309,
+    0.6554,
+    -1.454
+   ],
+   "center": [
+    -0.00028,
+    0.53274,
+    -1.57999
+   ],
+   "pivot": [
+    -0.00028,
+    0.53274,
+    -1.57999
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_fuel_pump",
+   "group": "engine",
+   "label": "Bomba de combustível",
+   "labelEn": "Fuel pump",
+   "info": "Bomba mecânica de diafragma, com a mangueira que leva a gasolina ao carburador.",
+   "infoEn": "Mechanical diaphragm pump, with the hose that takes the petrol to the carburettor.",
+   "faces": 2816,
+   "min": [
+    -0.027,
+    0.4462,
+    -1.6961
+   ],
+   "max": [
+    0.0641,
+    0.6361,
+    -1.60735
+   ],
+   "center": [
+    0.01855,
+    0.54115,
+    -1.65173
+   ],
+   "pivot": [
+    0.01855,
+    0.54115,
+    -1.65173
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_oil_filler",
+   "group": "engine",
+   "label": "Bocal de óleo com respiro",
+   "labelEn": "Oil filler and breather",
+   "info": "Bocal de abastecimento de óleo, com o respiro do cárter.",
+   "infoEn": "Oil filler neck with the crankcase breather.",
+   "faces": 1756,
+   "min": [
+    -0.20992,
+    0.36686,
+    -1.72853
+   ],
+   "max": [
+    -0.1168,
+    0.61477,
+    -1.63572
+   ],
+   "center": [
+    -0.16336,
+    0.49082,
+    -1.68212
+   ],
+   "pivot": [
+    -0.16336,
+    0.49082,
+    -1.68212
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_dipstick",
+   "group": "engine",
+   "label": "Vareta de óleo",
+   "labelEn": "Oil dipstick",
+   "info": "Vareta que mostra o nível do óleo no cárter.",
+   "infoEn": "Dipstick that shows the oil level in the sump.",
+   "faces": 344,
+   "min": [
+    -0.12858,
+    0.42906,
+    -1.717
+   ],
+   "max": [
+    -0.09372,
+    0.48372,
+    -1.705
+   ],
+   "center": [
+    -0.11115,
+    0.45639,
+    -1.711
+   ],
+   "pivot": [
+    -0.11115,
+    0.45639,
+    -1.711
+   ],
+   "axis": null
+  },
+  {
+   "id": "engine_muffler",
+   "group": "engine",
+   "label": "Silencioso",
+   "labelEn": "Muffler",
+   "info": "Silencioso transversal; junta o escape dos quatro cilindros.",
+   "infoEn": "Transverse muffler; it collects the exhaust of all four cylinders.",
+   "faces": 4512,
+   "min": [
+    -0.318,
+    0.1922,
+    -1.912
+   ],
+   "max": [
+    0.318,
+    0.3318,
+    -1.622
+   ],
+   "center": [
+    0.0,
+    0.262,
+    -1.767
+   ],
+   "pivot": [
+    0.0,
+    0.262,
+    -1.767
    ],
    "axis": null
   },
   {
    "id": "seat_front_left",
    "group": "interior",
-   "label": "Banco do motorista",
-   "descriptionKey": "Banco do motorista",
-   "sourceObject": "tripo-h3.5",
-   "faces": 165226,
+   "label": "Banco dianteiro esquerdo (motorista)",
+   "labelEn": "Left front seat (driver)",
+   "info": "Banco individual de encosto baixo, em courvin preto com gomos e vivo claro, sobre armação tubular e dois trilhos.",
+   "infoEn": "Low-back bucket seat in black leatherette with pleats and light piping, on a tubular frame and two rails.",
+   "faces": 9622,
    "min": [
-    0.09619,
-    0.32651,
-    -0.3724
+    0.0745,
+    0.2215,
+    -0.36652
    ],
    "max": [
-    0.53478,
-    1.01242,
-    0.32307
+    0.5665,
+    1.00217,
+    0.35242
    ],
    "center": [
-    0.31549,
-    0.66946,
-    -0.02466
+    0.3205,
+    0.61184,
+    -0.00705
    ],
    "pivot": [
-    0.31549,
-    0.66946,
-    -0.02466
+    0.3205,
+    0.61184,
+    -0.00705
    ],
    "axis": null
   },
   {
    "id": "seat_front_right",
    "group": "interior",
-   "label": "Banco do passageiro",
-   "descriptionKey": "Banco do passageiro",
-   "sourceObject": "tripo-h3.5",
-   "faces": 167669,
+   "label": "Banco dianteiro direito (passageiro)",
+   "labelEn": "Right front seat (passenger)",
+   "info": "Igual ao do motorista; o encosto tomba para a frente para dar acesso ao banco traseiro.",
+   "infoEn": "Same as the driver's; its backrest tips forward to reach the rear seat.",
+   "faces": 9622,
    "min": [
-    -0.53402,
-    0.32356,
-    -0.3724
+    -0.5665,
+    0.2215,
+    -0.36652
    ],
    "max": [
-    -0.09229,
-    1.01242,
-    0.3231
+    -0.0745,
+    1.00217,
+    0.35242
    ],
    "center": [
-    -0.31316,
-    0.66799,
-    -0.02465
+    -0.3205,
+    0.61184,
+    -0.00705
    ],
    "pivot": [
-    -0.31316,
-    0.66799,
-    -0.02465
+    -0.3205,
+    0.61184,
+    -0.00705
    ],
    "axis": null
   },
   {
-   "id": "seat_rear_bench",
+   "id": "seat_rear_cushion",
    "group": "interior",
-   "label": "Banco traseiro",
-   "descriptionKey": "Banco traseiro",
-   "sourceObject": "tripo-h3.5",
-   "faces": 60822,
+   "label": "Assento do banco traseiro",
+   "labelEn": "Rear seat cushion",
+   "info": "Assento inteiriço, recortado atrás para encaixar entre as caixas de roda; a bateria fica embaixo dele.",
+   "infoEn": "One-piece cushion, notched at the back to sit between the wheel housings; the battery lives under it.",
+   "faces": 6616,
    "min": [
-    -0.55364,
-    0.6815,
-    -1.27069
+    -0.6,
+    0.31205,
+    -0.99166
    ],
    "max": [
-    0.00789,
-    0.97739,
-    -0.97054
+    0.6,
+    0.53373,
+    -0.46658
    ],
    "center": [
-    -0.27287,
-    0.82944,
-    -1.12062
+    0.0,
+    0.42289,
+    -0.72912
    ],
    "pivot": [
-    -0.27287,
-    0.82944,
-    -1.12062
+    0.0,
+    0.42289,
+    -0.72912
+   ],
+   "axis": null
+  },
+  {
+   "id": "seat_rear_backrest",
+   "group": "interior",
+   "label": "Encosto do banco traseiro",
+   "labelEn": "Rear seat backrest",
+   "info": "Encosto inteiriço que rebate para a frente e aumenta o espaço de bagagem.",
+   "infoEn": "One-piece backrest that folds forward to enlarge the luggage space.",
+   "faces": 6930,
+   "min": [
+    -0.555,
+    0.44946,
+    -1.30376
+   ],
+   "max": [
+    0.555,
+    0.97192,
+    -0.98022
+   ],
+   "center": [
+    0.0,
+    0.71069,
+    -1.14199
+   ],
+   "pivot": [
+    0.0,
+    0.71069,
+    -1.14199
+   ],
+   "axis": null
+  },
+  {
+   "id": "dashboard",
+   "group": "interior",
+   "label": "Painel",
+   "labelEn": "Dashboard",
+   "info": "Painel de chapa estampada, pintado na cor do carro, com as grades do alto-falante e o friso cromado.",
+   "infoEn": "Pressed-steel dashboard painted in the body colour, with the speaker grilles and the chrome strip.",
+   "faces": 4232,
+   "min": [
+    -0.535,
+    0.861,
+    0.4737
+   ],
+   "max": [
+    0.535,
+    1.063,
+    0.64044
+   ],
+   "center": [
+    0.0,
+    0.962,
+    0.55707
+   ],
+   "pivot": [
+    0.0,
+    0.962,
+    0.55707
+   ],
+   "axis": null
+  },
+  {
+   "id": "speedometer",
+   "group": "interior",
+   "label": "Velocímetro",
+   "labelEn": "Speedometer",
+   "info": "Único instrumento grande do painel: velocímetro até 140 km/h com hodômetro e luzes-espia, atrás do volante.",
+   "infoEn": "The only large instrument: a speedometer to 140 km/h with odometer and warning lamps, right behind the wheel.",
+   "faces": 3432,
+   "min": [
+    0.2164,
+    0.8909,
+    0.47287
+   ],
+   "max": [
+    0.3336,
+    1.0081,
+    0.55446
+   ],
+   "center": [
+    0.275,
+    0.9495,
+    0.51367
+   ],
+   "pivot": [
+    0.275,
+    0.9495,
+    0.51367
+   ],
+   "axis": null
+  },
+  {
+   "id": "fuel_gauge",
+   "group": "interior",
+   "label": "Marcador de combustível",
+   "labelEn": "Fuel gauge",
+   "info": "Marcador mecânico do tanque dianteiro de 40 litros, ligado à boia por um cabo.",
+   "infoEn": "Mechanical gauge for the 40-litre front tank, worked by a cable from the float.",
+   "faces": 608,
+   "min": [
+    0.138,
+    0.9305,
+    0.47334
+   ],
+   "max": [
+    0.19,
+    0.9765,
+    0.5279
+   ],
+   "center": [
+    0.164,
+    0.9535,
+    0.50062
+   ],
+   "pivot": [
+    0.164,
+    0.9535,
+    0.50062
+   ],
+   "axis": null
+  },
+  {
+   "id": "glovebox_door",
+   "group": "interior",
+   "label": "Tampa do porta-luvas",
+   "labelEn": "Glovebox door",
+   "info": "Tampa de chapa na cor do carro, articulada embaixo, com botão de pressão cromado.",
+   "infoEn": "Sheet-metal door in the body colour, hinged at the bottom, with a chrome push button.",
+   "faces": 464,
+   "min": [
+    -0.46882,
+    0.89632,
+    0.47763
+   ],
+   "max": [
+    -0.15318,
+    0.97568,
+    0.50888
+   ],
+   "center": [
+    -0.311,
+    0.936,
+    0.49325
+   ],
+   "pivot": [
+    -0.311,
+    0.896,
+    0.48699
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "ashtray",
+   "group": "interior",
+   "label": "Cinzeiro",
+   "labelEn": "Ashtray",
+   "info": "Gaveta de aço que corre para fora, com puxador de marfim.",
+   "infoEn": "Steel drawer that slides out, with an ivory pull.",
+   "faces": 448,
+   "min": [
+    -0.02104,
+    0.88638,
+    0.45859
+   ],
+   "max": [
+    0.05704,
+    0.91562,
+    0.54807
+   ],
+   "center": [
+    0.018,
+    0.901,
+    0.50333
+   ],
+   "pivot": [
+    0.018,
+    0.901,
+    0.50333
+   ],
+   "axis": null
+  },
+  {
+   "id": "dash_knobs",
+   "group": "interior",
+   "label": "Botões do painel",
+   "labelEn": "Dashboard knobs",
+   "info": "Botões de puxar em marfim: faróis e limpadores de para-brisa.",
+   "infoEn": "Ivory pull knobs: headlights and windshield wipers.",
+   "faces": 768,
+   "min": [
+    -0.0558,
+    0.9967,
+    0.45613
+   ],
+   "max": [
+    0.0958,
+    1.0183,
+    0.48174
+   ],
+   "center": [
+    0.02,
+    1.0075,
+    0.46894
+   ],
+   "pivot": [
+    0.02,
+    1.0075,
+    0.46894
+   ],
+   "axis": null
+  },
+  {
+   "id": "grab_handle",
+   "group": "interior",
+   "label": "Alça do passageiro",
+   "labelEn": "Passenger grab handle",
+   "info": "Alça de marfim presa no painel, à frente do passageiro.",
+   "infoEn": "Ivory grab handle on the dashboard in front of the passenger.",
+   "faces": 788,
+   "min": [
+    -0.4195,
+    1.00916,
+    0.46907
+   ],
+   "max": [
+    -0.2265,
+    1.05552,
+    0.51505
+   ],
+   "center": [
+    -0.323,
+    1.03234,
+    0.49206
+   ],
+   "pivot": [
+    -0.323,
+    1.03234,
+    0.49206
    ],
    "axis": null
   },
@@ -625,290 +5409,325 @@
    "id": "steering_wheel",
    "group": "interior",
    "label": "Volante",
-   "descriptionKey": "Volante",
-   "sourceObject": "tripo-h3.5",
-   "faces": 54727,
+   "labelEn": "Steering wheel",
+   "info": "Volante fino de dois raios, 400 mm de diâmetro, com meio aro de buzina cromado. Dá 2,6 voltas de batente a batente.",
+   "infoEn": "Thin two-spoke wheel, 400 mm across, with a chrome half horn ring. It turns 2.6 times lock to lock.",
+   "faces": 5108,
    "min": [
-    0.09792,
-    0.80264,
-    0.28537
+    0.075,
+    0.69762,
+    0.26584
    ],
    "max": [
-    0.45153,
-    1.13128,
-    0.41889
+    0.475,
+    1.06838,
+    0.45794
    ],
    "center": [
-    0.27473,
-    0.96696,
-    0.35213
+    0.275,
+    0.883,
+    0.36189
    ],
    "pivot": [
-    0.27473,
-    0.96696,
-    0.35213
+    0.275,
+    0.883,
+    0.352
    ],
    "axis": [
-    -1e-05,
-    0.3095,
-    -0.9509
+    0.0,
+    0.3879,
+    -0.9217
    ]
   },
   {
-   "id": "taillight_left",
-   "group": "trim",
-   "label": "Lanterna traseira esquerda",
-   "descriptionKey": "Lanterna traseira esquerda",
-   "sourceObject": "tripo-h3.5",
-   "faces": 13277,
+   "id": "steering_column",
+   "group": "interior",
+   "label": "Coluna de direção",
+   "labelEn": "Steering column",
+   "info": "Tubo que guia a árvore de direção do volante até a caixa, com a alavanca das setas à esquerda.",
+   "infoEn": "Tube that carries the steering shaft from the wheel to the steering box, with the indicator stalk on the left.",
+   "faces": 1048,
    "min": [
-    0.4977,
-    0.41027,
-    -1.86812
+    0.244,
+    0.61273,
+    0.44068
    ],
    "max": [
-    0.58397,
-    0.70451,
-    -1.61648
+    0.41612,
+    0.87258,
+    0.93941
    ],
    "center": [
-    0.54083,
-    0.55739,
-    -1.7423
+    0.33006,
+    0.74265,
+    0.69004
    ],
    "pivot": [
-    0.54083,
-    0.55739,
-    -1.7423
+    0.33006,
+    0.74265,
+    0.69004
    ],
    "axis": null
   },
   {
-   "id": "taillight_right",
-   "group": "trim",
-   "label": "Lanterna traseira direita",
-   "descriptionKey": "Lanterna traseira direita",
-   "sourceObject": "tripo-h3.5",
-   "faces": 12765,
+   "id": "gear_lever",
+   "group": "interior",
+   "label": "Alavanca de câmbio",
+   "labelEn": "Gear lever",
+   "info": "Alavanca longa no túnel central: quatro marchas à frente, todas sincronizadas, e a ré.",
+   "infoEn": "Long lever on the centre tunnel: four forward gears, all with synchromesh, and reverse.",
+   "faces": 2284,
    "min": [
-    -0.58333,
-    0.41018,
-    -1.8685
+    -0.053,
+    0.3892,
+    0.1165
    ],
    "max": [
-    -0.4984,
-    0.70445,
-    -1.61586
+    0.053,
+    0.72492,
+    0.303
    ],
    "center": [
-    -0.54087,
-    0.55732,
-    -1.74218
+    0.0,
+    0.55706,
+    0.20975
    ],
    "pivot": [
-    -0.54087,
-    0.55732,
-    -1.74218
+    0.0,
+    0.3892,
+    0.25
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "handbrake_lever",
+   "group": "interior",
+   "label": "Freio de mão",
+   "labelEn": "Handbrake lever",
+   "info": "Puxa por cabos os freios traseiros. Ao lado ficam as duas alavancas do ar quente, novidade do modelo 1965.",
+   "infoEn": "Pulls the rear brakes through cables. Beside it sit the two heater levers, new for the 1965 model.",
+   "faces": 2880,
+   "min": [
+    -0.0375,
+    0.3894,
+    -0.22
+   ],
+   "max": [
+    0.0375,
+    0.49094,
+    0.14271
+   ],
+   "center": [
+    0.0,
+    0.44017,
+    -0.03865
+   ],
+   "pivot": [
+    0.0,
+    0.4072,
+    -0.16
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "pedal_cluster",
+   "group": "interior",
+   "label": "Pedais",
+   "labelEn": "Pedals",
+   "info": "Embreagem e freio articulados no assoalho, num eixo preso ao túnel; o acelerador é um rolete.",
+   "infoEn": "Clutch and brake hinged at the floor on a shaft fixed to the tunnel; the accelerator is a roller.",
+   "faces": 2532,
+   "min": [
+    0.097,
+    0.2225,
+    0.723
+   ],
+   "max": [
+    0.343,
+    0.40807,
+    0.92114
+   ],
+   "center": [
+    0.22,
+    0.31528,
+    0.82207
+   ],
+   "pivot": [
+    0.2175,
+    0.265,
+    0.858
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "id": "rearview_mirror",
+   "group": "interior",
+   "label": "Retrovisor interno",
+   "labelEn": "Rear-view mirror",
+   "info": "Espelho preso por uma haste à travessa acima do para-brisa, com junta de esfera.",
+   "infoEn": "Mirror hung on a stem from the header above the windshield, on a ball joint.",
+   "faces": 1080,
+   "min": [
+    -0.095,
+    1.28358,
+    0.27463
+   ],
+   "max": [
+    0.08944,
+    1.37859,
+    0.38369
+   ],
+   "center": [
+    -0.00278,
+    1.33108,
+    0.32916
+   ],
+   "pivot": [
+    -0.00835,
+    1.31782,
+    0.33948
    ],
    "axis": null
   },
   {
-   "id": "wheel_front_left",
-   "group": "wheels",
-   "label": "Roda dianteira esquerda",
-   "descriptionKey": "Roda dianteira esquerda",
-   "sourceObject": "tripo-h3.5",
-   "faces": 196574,
+   "id": "sun_visor_left",
+   "group": "interior",
+   "label": "Para-sol esquerdo",
+   "labelEn": "Left sun visor",
+   "info": "Para-sol estofado, preso por uma haste cromada à travessa do teto.",
+   "infoEn": "Padded sun visor on a chrome rod fixed to the roof header.",
+   "faces": 564,
    "min": [
-    0.55583,
-    0.0,
-    0.87616
+    0.13705,
+    1.27178,
+    0.22506
    ],
    "max": [
-    0.74643,
-    0.64292,
-    1.52272
+    0.48823,
+    1.38357,
+    0.36477
    ],
    "center": [
-    0.65113,
-    0.32146,
-    1.19944
+    0.31264,
+    1.32767,
+    0.29491
    ],
    "pivot": [
-    0.65113,
-    0.32146,
-    1.19944
+    0.135,
+    1.342,
+    0.346
    ],
    "axis": [
-    1.0,
-    0.0,
-    -0.0
+    0.978,
+    -0.20822,
+    0.01262
    ]
   },
   {
-   "id": "wheel_front_right",
-   "group": "wheels",
-   "label": "Roda dianteira direita",
-   "descriptionKey": "Roda dianteira direita",
-   "sourceObject": "tripo-h3.5",
-   "faces": 195730,
+   "id": "sun_visor_right",
+   "group": "interior",
+   "label": "Para-sol direito",
+   "labelEn": "Right sun visor",
+   "info": "Para-sol do passageiro, igual ao do motorista.",
+   "infoEn": "Passenger sun visor, same as the driver's.",
+   "faces": 564,
    "min": [
-    -0.74418,
-    0.00306,
-    0.87703
+    -0.48823,
+    1.27178,
+    0.22506
    ],
    "max": [
-    -0.55526,
-    0.63901,
-    1.52409
+    -0.13705,
+    1.38357,
+    0.36477
    ],
    "center": [
-    -0.64972,
-    0.32104,
-    1.20056
+    -0.31264,
+    1.32767,
+    0.29491
    ],
    "pivot": [
-    -0.64972,
-    0.32104,
-    1.20056
+    -0.135,
+    1.342,
+    0.346
    ],
    "axis": [
-    1.0,
+    -0.978,
+    -0.20822,
+    0.01262
+   ]
+  },
+  {
+   "id": "floor_mats",
+   "group": "interior",
+   "label": "Tapetes de borracha",
+   "labelEn": "Rubber floor mats",
+   "info": "Borracha frisada sobre o assoalho e o túnel; estreita entre as caixas de roda e sobe pela parede dos pedais.",
+   "infoEn": "Ribbed rubber over the floor and the tunnel; it narrows between the wheel housings and runs up the pedal bulkhead.",
+   "faces": 4260,
+   "min": [
+    -0.615,
+    0.213,
+    -0.455
+   ],
+   "max": [
+    0.615,
+    0.389,
+    0.91543
+   ],
+   "center": [
     0.0,
-    -0.0
-   ]
-  },
-  {
-   "id": "wheel_rear_left",
-   "group": "wheels",
-   "label": "Roda traseira esquerda",
-   "descriptionKey": "Roda traseira esquerda",
-   "sourceObject": "tripo-h3.5",
-   "faces": 195896,
-   "min": [
-    0.55422,
-    0.01352,
-    -1.52519
-   ],
-   "max": [
-    0.74425,
-    0.64172,
-    -0.87416
-   ],
-   "center": [
-    0.64924,
-    0.32762,
-    -1.19967
+    0.301,
+    0.23021
    ],
    "pivot": [
-    0.64924,
-    0.32762,
-    -1.19967
-   ],
-   "axis": [
-    1.0,
     0.0,
-    -0.0
-   ]
+    0.301,
+    0.23021
+   ],
+   "axis": null
   },
   {
-   "id": "wheel_rear_right",
-   "group": "wheels",
-   "label": "Roda traseira direita",
-   "descriptionKey": "Roda traseira direita",
-   "sourceObject": "tripo-h3.5",
-   "faces": 198176,
+   "id": "rear_luggage_tray",
+   "group": "interior",
+   "label": "Forro do porta-objetos",
+   "labelEn": "Rear luggage well lining",
+   "info": "Forro do vão atrás do banco traseiro, o segundo porta-malas do carro, em cima do câmbio.",
+   "infoEn": "Lining of the well behind the rear seat, the car's second luggage space, above the gearbox.",
+   "faces": 344,
    "min": [
-    -0.74474,
-    0.00445,
-    -1.52593
+    -0.445,
+    0.647,
+    -1.44
    ],
    "max": [
-    -0.55656,
-    0.64063,
-    -0.87472
+    0.445,
+    0.93,
+    -1.2186
    ],
    "center": [
-    -0.65065,
-    0.32254,
-    -1.20033
-   ],
-   "pivot": [
-    -0.65065,
-    0.32254,
-    -1.20033
-   ],
-   "axis": [
-    1.0,
     0.0,
-    -0.0
-   ]
-  },
-  {
-   "id": "wiper_left",
-   "group": "trim",
-   "label": "Limpador esquerdo",
-   "descriptionKey": "Limpador esquerdo",
-   "sourceObject": "tripo-h3.5",
-   "faces": 12758,
-   "min": [
-    0.15694,
-    1.04763,
-    0.53646
-   ],
-   "max": [
-    0.49578,
-    1.10039,
-    0.66408
-   ],
-   "center": [
-    0.32636,
-    1.07401,
-    0.60027
+    0.7885,
+    -1.3293
    ],
    "pivot": [
-    0.48513,
-    1.04763,
-    0.54987
+    0.0,
+    0.7885,
+    -1.3293
    ],
-   "axis": [
-    -0.01801,
-    0.57862,
-    0.8154
-   ]
-  },
-  {
-   "id": "wiper_right",
-   "group": "trim",
-   "label": "Limpador direito",
-   "descriptionKey": "Limpador direito",
-   "sourceObject": "tripo-h3.5",
-   "faces": 11859,
-   "min": [
-    -0.22546,
-    1.04992,
-    0.55298
-   ],
-   "max": [
-    0.11533,
-    1.13513,
-    0.66445
-   ],
-   "center": [
-    -0.05507,
-    1.09252,
-    0.60871
-   ],
-   "pivot": [
-    -0.21593,
-    1.04992,
-    0.60986
-   ],
-   "axis": [
-    -0.01801,
-    0.57862,
-    0.8154
-   ]
+   "axis": null
   }
  ]
 }

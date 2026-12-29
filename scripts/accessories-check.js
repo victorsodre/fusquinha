@@ -8,8 +8,12 @@ async page => {
   const settle = () => page.waitForFunction(() => document.querySelector('canvas').dataset.settled === 'true');
   const click = name => page.getByRole('button', { name, exact: true }).click();
   const sound = name => page.locator(`audio[data-sfx="${name}"]`);
-  await page.setViewportSize({ width: 1440, height: 900 }); await page.reload();
-  await page.locator('canvas[data-ready="true"][data-lighting="studio"]').waitFor(); await settle();
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.evaluate(() => localStorage.setItem('fusquinha.locale', 'pt-BR'));
+  await page.reload();
+  await page.locator('canvas[data-ready="true"][data-lighting="studio"]').waitFor({ timeout: 30000 }); await settle();
+  const total = await page.locator('canvas').getAttribute('data-pieces');
+  assert(await page.locator('canvas').getAttribute('data-rig-missing') === '', 'Every animated piece must be in the catalog');
   assert(await page.locator('audio[data-sfx]').count() === 6, 'All six edited cues must be available');
   assert(await page.locator('audio').evaluateAll(nodes => nodes.every(audio => audio.paused)), 'No sound may autoplay');
   await click('Ligar faróis');
@@ -60,7 +64,7 @@ async page => {
   await click('Separar todas as peças');
   await page.waitForFunction(() => document.querySelector('canvas').dataset.explosion === '1.000'); await settle();
   assert(await page.locator('canvas').getAttribute('data-door-angle') === '0.0000', 'Disassembly must restore articulation to its base pose');
-  assert(await page.locator('canvas').getAttribute('data-visible-pieces') === '28', 'Articulation must not lose pieces');
+  assert(Number(total) >= 100 && await page.locator('canvas').getAttribute('data-visible-pieces') === total, 'Articulation must not lose pieces');
   await click('Montar Fusca'); await settle();
   const frame = Number(await page.locator('canvas').getAttribute('data-frames'));
   await page.setViewportSize({ width: 390, height: 844 });
